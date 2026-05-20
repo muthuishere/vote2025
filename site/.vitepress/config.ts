@@ -38,6 +38,7 @@ export default defineConfig({
           { text: 'Third-front → TVK', link: '/findings/third-front-collapse' },
           { text: 'Kolathur: Stalin\'s loss', link: '/findings/kolathur-drama' },
           { text: 'DMK bled uniformly', link: '/findings/dmk-bastions' },
+          { text: 'Where TVK lost (caste map)', link: '/findings/tvk-loss-map' },
         ],
       },
       {

@@ -38,6 +38,10 @@ features:
     title: Stalin never led a single round in Kolathur
     details: Sitting CM lost his own seat. Round-by-round shows Babu (TVK) ahead from round 1. The postal-vote effect just barely shows up.
     link: /findings/kolathur-drama
+  - icon: 🗺️
+    title: Where TVK lost — by caste belt
+    details: TVK won 0 of 6 in Kanniyakumari (47% Christian) and 0 in Cauvery delta + Vanniyar belt. The Christian-vote-for-TVK hypothesis fails. Caste-bloc holdouts explain the loss map.
+    link: /findings/tvk-loss-map
 ---
 
 ## What's different about this site
