@@ -29,16 +29,40 @@ export default defineConfig({
         ],
       },
       {
-        text: 'Data findings',
+        text: '🔥 Start here',
+        items: [
+          { text: '100+ specific findings (index)', link: '/findings/100-insights' },
+          { text: 'Numbers (corrected)', link: '/numbers' },
+        ],
+      },
+      {
+        text: 'Headline findings',
         items: [
           { text: 'Cliffhangers (1-vote AC)', link: '/findings/cliffhangers' },
+          { text: 'Blowouts (EPS by 98,110)', link: '/findings/blowouts' },
+          { text: 'Where TVK lost (caste map)', link: '/findings/tvk-loss-map' },
           { text: 'Postal vs EVM (−10.6 pp on TVK)', link: '/findings/postal-vs-evm' },
+          { text: 'Vote efficiency (IUML 100%, BJP 3%)', link: '/findings/vote-efficiency' },
+          { text: 'Multi-corner contests (ENP 3.24)', link: '/findings/multi-corner' },
+        ],
+      },
+      {
+        text: 'Party deep dives',
+        items: [
+          { text: 'TVK (108 wins, 11 majorities)', link: '/findings/tvk-deep' },
+          { text: 'DMK (59 from 133)', link: '/findings/dmk-deep' },
+          { text: 'AIADMK (47, EPS by 98k)', link: '/findings/aiadmk-deep' },
+          { text: 'Reserved seats (TVK 23 of 44)', link: '/findings/reserved-deep' },
+          { text: 'Flip matrix (DMK→TVK 65)', link: '/findings/flip-matrix' },
+        ],
+      },
+      {
+        text: 'Counting drama',
+        items: [
           { text: 'Round-wise drama (AC 56)', link: '/findings/round-drama' },
-          { text: 'Vote-to-seat efficiency', link: '/findings/vote-efficiency' },
-          { text: 'Third-front → TVK', link: '/findings/third-front-collapse' },
           { text: 'Kolathur: Stalin\'s loss', link: '/findings/kolathur-drama' },
           { text: 'DMK bled uniformly', link: '/findings/dmk-bastions' },
-          { text: 'Where TVK lost (caste map)', link: '/findings/tvk-loss-map' },
+          { text: 'Third-front → TVK', link: '/findings/third-front-collapse' },
         ],
       },
       {

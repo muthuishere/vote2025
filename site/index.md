@@ -42,6 +42,10 @@ features:
     title: Where TVK lost — by caste belt
     details: TVK won 0 of 6 in Kanniyakumari (47% Christian) and 0 in Cauvery delta + Vanniyar belt. The Christian-vote-for-TVK hypothesis fails. Caste-bloc holdouts explain the loss map.
     link: /findings/tvk-loss-map
+  - icon: 💯
+    title: 110+ specific findings (index)
+    details: One-page index of every specific number we found — closest races, blowouts, flip matrix, reserved-seat winners, vote efficiency, drama. Each line cites the parquet + code.
+    link: /findings/100-insights
 ---
 
 ## What's different about this site

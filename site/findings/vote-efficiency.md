@@ -1,80 +1,101 @@
-# Finding — Vote efficiency: who converted votes into seats, and who didn't
+# Finding — Vote efficiency: who converted the cheapest, who wasted the most
 
-> *TVK had a 46.4% win rate (108 of 233 contested). DMK 33.5%. AIADMK 27.3%. BJP 3.0% (1 of 33). Naam Tamilar Katchi contested all 234 — won zero. And someone got 42.5% of votes in their AC and still LOST.*
+> *IUML needed 71,000 votes per seat won. BJP needed 1.47 million. NTK wasted all 1.97 million of their votes. DMK wasted 7.6 million in losing races — about the same as TVK's 7.6 million wasted.*
 
-## Win rates by party
+## Votes per seat (across major parties)
 
-| Party | Contested | Won | Win rate | Median % when WON | Median % when LOST |
-|---|---|---|---|---|---|
-| **IUML** | 2 | 2 | **100%** | 33.9 | — |
-| **TVK** | 233 | **108** | **46.4%** | 40.5 | 29.8 |
-| **CPI** | 5 | 2 | 40.0% | 38.4 | 29.4 |
-| **DMK** | 176 | 59 | 33.5% | 36.2 | 30.0 |
-| **AIADMK** | 172 | 47 | 27.3% | 36.3 | 27.0 |
-| VCK | 8 | 2 | 25.0% | 39.0 | 31.0 |
-| PMK | 18 | 4 | 22.2% | 37.5 | 26.6 |
-| INC | 28 | 5 | 17.9% | 36.1 | 26.7 |
-| **BJP** | 33 | 1 | **3.0%** | 32.6 (only 1 win) | 21.8 |
-| **NTK** | **234** | **0** | **0.0%** | — | 3.5 |
+| Party | Statewide vote % | Total votes | Seats won | Votes per seat |
+|---|---|---|---|---|
+| **IUML** | 0.29% | ~142K | **2** | **71,232** |
+| CPI(M) | 0.60% | ~294K | 2 | 146,908 |
+| TVK | 34.92% | 17.2M | 108 | 159,502 |
+| CPI | 0.66% | ~327K | 2 | 163,244 |
+| DMK | 24.19% | 11.9M | 59 | 202,189 |
+| AIADMK | 21.21% | 10.5M | 47 | 222,599 |
+| VCK | 1.09% | ~540K | 2 | 270,028 |
+| PMK | 2.17% | 1.07M | 4 | 267,686 |
+| INC | 3.37% | 1.66M | 5 | 332,262 |
+| AMMK | 0.86% | ~425K | 1 | 425,345 |
+| DMDK | 1.20% | ~589K | 1 | 589,500 |
+| BJP | 2.97% | 1.47M | **1** | **1,467,024** |
+| NTK | 4.00% | 1.97M | 0 | infinity (wasted) |
+| IND | 1.06% | ~525K | 0 | infinity |
+| NOTA | 0.41% | ~200K | 0 | (not a party) |
 
-## What this says
-
-::: tip TVK was the most efficient vote-to-seat converter
-46% of TVK's contested ACs flipped to TVK wins. Vijay's first election achieved a win rate **higher than DMK or AIADMK** despite running solo without any alliance arithmetic. Compare to BJP (3%) and NTK (0%) — both contested widely and converted little.
+::: tip IUML is the most efficient party in TN 2026
+IUML contested 2 seats, won 2 seats, needed only 71,232 votes per seat. They picked their fights — minority-Muslim ACs — and won both. **Tightest target/spread strategy of any party in TN.**
 :::
 
-## The "got 42% and still lost" phenomenon
+## Wasted votes by party (votes cast in losing seats)
 
-In a multi-party first-past-the-post system with no alliance arithmetic, you can win with 34% or lose with 42%. The data:
+| Party | Wasted votes | Wasted % of party total |
+|---|---|---|
+| DMK | 7,627,583 | 64% |
+| TVK | 7,587,869 | 44% |
+| AIADMK | 6,589,489 | 63% |
+| **NTK** | **1,972,537** | **100%** (zero seats) |
+| BJP | 1,418,536 | 97% |
+| INC | 1,329,825 | 80% |
+| PMK | 740,112 | 69% |
 
-- **Maximum vote share when LOSING: TVK 42.5%, DMK 40.3%, AIADMK 35.8%**. Specific ACs where someone got >40% and still didn't win.
-- **Minimum vote share when WINNING: TVK 29.3%, DMK 29.4%, AIADMK 31.4%**. Some winners squeaked through under 30%.
+::: warning DMK and TVK wasted similar absolute votes
+**DMK wasted 7.63M votes; TVK wasted 7.59M** — almost identical absolute waste. But TVK got 108 seats from their effort, DMK only 59. TVK was twice as efficient at converting non-wasted votes into seats.
+:::
 
-This means: in a tight three-way TN race, the difference between winning and losing is often 5 percentage points. The vote-to-seat function is steeply non-linear around the 33-35% mark.
+## The two parties that wasted everything
 
-## NTK — contested all 234, won zero
+- **NTK** contested all 234 ACs and won zero. Every single one of their 1,972,537 votes went into a losing campaign. **100% wastage.**
+- **IND candidates** collectively got 524,744 votes across 232 ACs they contested. No Independent won. 100% wastage.
 
-Naam Tamilar Katchi was on the ballot in all 234 ACs. They won zero. Their median vote share: 3.49%. Maximum: 13.4%.
+These are the two "presence-only" entities in TN 2026 — voters who chose them sent a signal but got no representation.
 
-Either you're a swing-mode third-party draining votes (and NTK does that — they routinely poll 3-5% statewide), or you commit to a focused contest to win specific seats. NTK's universal-contest strategy got them statewide presence but no representation. **They're not a party; they're a protest vote channel.**
+## BJP's worst case
 
-## BJP's collapse (in seats won)
+BJP contested 33, won 1. The 1 they won (their lone victory) absorbed ~50K of their 1.47M total votes. The remaining **~1.42M votes were wasted** in 32 contests where they came 3rd or 4th. Their effective "votes per seat" of 1,467,024 is the worst of any major party in TN 2026.
 
-BJP contested 33 seats in 2026 (up from 20 in 2021 as part of the expanded NDA allocation). They won 1. Their **median vote share where they contested was 22% — well below the 29-33% range of winning candidates.**
+This reflects the NDA seat-sharing calculation that failed: BJP got allocated 33 seats expecting NDA wave + AIADMK transfer. The TVK wave neutralised the anti-DMK vote that would have gone to NDA candidates.
 
-For comparison:
-- 2021: BJP contested 20, won 4. Win rate 20%.
-- 2026: BJP contested 33, won 1. Win rate 3%.
+## How TVK was so efficient
 
-The contesting-more-seats strategy backfired — BJP traded a 4-seat caucus (with 20% conversion) for 1 seat (3% conversion). The "more seats means more wins" calculus failed because TVK absorbed the anti-DMK vote that had previously gone to BJP candidates in NDA fights.
+TVK got 34.92% statewide → 108 seats → 159,502 votes/seat. Compare to DMK (202K) and AIADMK (223K). The mechanism:
 
-## CPI(M) + VCK — the DMK alliance allies
+- **High win rate (46.4%)** — TVK won close races more often than they lost them
+- **Concentrated wins** — TVK's 108 wins had above-average margins (median ~25K vs TVK statewide ~159K/seat efficiency)
+- **No alliance arithmetic** — TVK ran solo, didn't lose seats to allies, got every vote they earned
 
-CPI and CPI(M) are part of the DMK alliance. CPI got 5 seats with 40% conversion (2 wins). CPI(M) won 4 seats (per total). VCK won 2 of 8 (25%). The Left/SC allies held up better than DMK itself in conversion rate, suggesting they ran in safer DMK-stronghold pockets that even the TVK wave couldn't crack.
+The "votes per seat" math benefits parties that:
+1. Pick fights they can win (IUML's 100% win rate at 2 seats is the extreme case)
+2. Win those fights by efficient margins (not too narrow, not blowouts)
+3. Don't waste effort on lost causes (TVK only contested 233 — they had a near-universal strategy)
 
-## The compactness angle
+## Vote-share spread per party (compactness)
 
-How tightly clustered is each party's vote share across ACs?
+This tells you whether a party ran "high everywhere" or "high in some, low in others":
 
-| Party | Median % | P10–P90 spread | Standard deviation |
+| Party | Median % | P10-P90 spread | Std dev |
 |---|---|---|---|
-| INC | 28.2 | 10.5 | 4.6 |
-| DMK | 31.8 | 11.7 | 5.1 |
-| BJP | 22.0 | 15.3 | 6.1 |
-| TVK | 33.7 | 19.4 | 7.5 |
-| AIADMK | 28.8 | 21.0 | 8.3 |
-| PMK | 28.2 | 16.7 | 9.0 |
-| NTK | 3.5 | 4.0 | 1.7 |
+| **INC** | 28.19 | **10.5** | 4.6 — most compact |
+| DMK | 31.80 | 11.7 | 5.1 |
+| BJP | 21.98 | 15.3 | 6.1 |
+| TVK | 33.73 | 19.4 | 7.5 |
+| PMK | 28.16 | 16.7 | 9.0 |
+| **AIADMK** | 28.84 | **21.0** | 8.3 — most variable |
+| NTK | 3.49 | 4.0 | 1.7 |
 
-- **DMK and INC are the most compact** — they ran similar vote shares across many ACs. Hallmark of a disciplined statewide machine.
-- **AIADMK is the most variable** — wide vote share spread (P10 to P90 of 21 percentage points). Pockets of strength and weakness.
-- **TVK is in between** — broader spread than DMK but not as wide as AIADMK. Their wave reached most places but unevenly.
-- **NTK is hyper-compact at low share** — same 3-4% everywhere, no concentration.
+- **INC + DMK** are the most compact campaigns — same vote share in similar shape across ACs.
+- **AIADMK + PMK** have wider variance — depends heavily on AC-specific community alignment.
+- **TVK** is broader than DMK but not as variable as AIADMK — wave reached most places, just unevenly.
 
-## What you can't see in headline vote-share numbers
+## What this says structurally
 
-The win-rate × median-share-when-winning matrix is the cleaner story than "TVK got 34%." It tells you that TVK *converted at 46%* with a *40.5% winning-pace* — much higher than the 33% statewide median, because they won the contested races by larger margins than they lost the unwinnable ones.
+- **Two-party** mature dynamics produce stable vote-share spreads (DMK ≈ 5pp std dev)
+- **Wave-party** like TVK produce moderate variance (7.5pp std dev) — they hit most places but not all
+- **Caste-bloc** parties like PMK produce high variance (9pp std dev) — strong where bloc lives, absent elsewhere
+- **Niche** parties (IUML) produce extreme efficiency in small target zones
 
 ## Cross-check
 
-All numbers from `s3://tnelection2026/results/curated/year=2026/ac=*/candidate_totals.parquet` joined to per-AC winners (rank-1 by total_votes). `pipelines/deep_dive.py`.
+- All numbers from `s3://tnelection2026/results/curated/year=2026/...`
+- Wasted votes = vote total in ACs where party != winner
+- Vote-share spread = polars `.std()` and `.quantile(0.10)` / `.quantile(0.90)` per party
+- Code: `pipelines/mega_insights.py` (S7 + S15 sections)

@@ -1,0 +1,4152 @@
+{
+  "generated_at": "2026-05-20T03:32:15.696461Z",
+  "S1_closest_30_races": [
+    {
+      "ac_no": 185,
+      "ac_name": "Tiruppattur",
+      "district_name": "Tiruppattur",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "SEENIVASA SETHUPATHY. R",
+      "w_votes": 83375,
+      "r_party": "DMK",
+      "r_cand": "PERIAKARUPPAN. KR",
+      "r_votes": 83374,
+      "margin": 1
+    },
+    {
+      "ac_no": 54,
+      "ac_name": "Veppanahalli",
+      "district_name": "Krishnagiri",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "SRINIVASAN.P.S",
+      "w_votes": 74691,
+      "r_party": "AIADMK",
+      "r_cand": "MUNUSAMY.K.P",
+      "r_votes": 74553,
+      "margin": 138
+    },
+    {
+      "ac_no": 229,
+      "ac_name": "Kanniyakumari",
+      "district_name": "Kanniyakumari",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "THALAVAI SUNDARAM. N",
+      "w_votes": 75045,
+      "r_party": "DMK",
+      "r_cand": "MAHESH.R",
+      "r_votes": 74831,
+      "margin": 214
+    },
+    {
+      "ac_no": 66,
+      "ac_name": "Polur",
+      "district_name": "Tiruvannamalai",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "ABISHEK. R",
+      "w_votes": 67961,
+      "r_party": "DMDK",
+      "r_cand": "SARAVANAN. P",
+      "r_votes": 67734,
+      "margin": 227
+    },
+    {
+      "ac_no": 76,
+      "ac_name": "Tirukkoyilur",
+      "district_name": "Villuppuram",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "PALANISAMY S",
+      "w_votes": 73033,
+      "r_party": "TVK",
+      "r_cand": "VIJAY R BARANIBALAAJI",
+      "r_votes": 72748,
+      "margin": 285
+    },
+    {
+      "ac_no": 95,
+      "ac_name": "Paramathi-Velur",
+      "district_name": "Namakkal",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "SEKAR S",
+      "w_votes": 61349,
+      "r_party": "DMK",
+      "r_cand": "MOORTHIY K S",
+      "r_votes": 61041,
+      "margin": 308
+    },
+    {
+      "ac_no": 137,
+      "ac_name": "Kulithalai",
+      "district_name": "Karur",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "SURIYANUR. A. CHANDRAN",
+      "w_votes": 68138,
+      "r_party": "TVK",
+      "r_cand": "G.BALASUBRAMANI",
+      "r_votes": 67559,
+      "margin": 579
+    },
+    {
+      "ac_no": 171,
+      "ac_name": "Kumbakonam",
+      "district_name": "Thanjavur",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "VINOTH",
+      "w_votes": 78650,
+      "r_party": "DMK",
+      "r_cand": "ANBALAGAN G",
+      "r_votes": 77971,
+      "margin": 679
+    },
+    {
+      "ac_no": 127,
+      "ac_name": "Palani",
+      "district_name": "Dindigul",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "RAVIMANOHARAN. K",
+      "w_votes": 66986,
+      "r_party": "TVK",
+      "r_cand": "DR. PRAVEEN KUMAR. M",
+      "r_votes": 66293,
+      "margin": 693
+    },
+    {
+      "ac_no": 72,
+      "ac_name": "Tindivanam",
+      "district_name": "Villuppuram",
+      "constituency_type": "SC",
+      "w_party": "VCK",
+      "w_cand": "VANNI ARASU",
+      "w_votes": 63833,
+      "r_party": "AIADMK",
+      "r_cand": "ARJUNAN. P",
+      "r_votes": 63099,
+      "margin": 734
+    },
+    {
+      "ac_no": 201,
+      "ac_name": "Cumbum",
+      "district_name": "Theni",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "JEGANATHMISHRA PLA",
+      "w_votes": 85394,
+      "r_party": "DMK",
+      "r_cand": "ERAMAKRISHNAN N",
+      "r_votes": 84643,
+      "margin": 751
+    },
+    {
+      "ac_no": 80,
+      "ac_name": "Kallakurichi",
+      "district_name": "Kallakurichi",
+      "constituency_type": "SC",
+      "w_party": "TVK",
+      "w_cand": "ARUL VIGNESH C",
+      "w_votes": 81132,
+      "r_party": "AIADMK",
+      "r_cand": "RAJEEVGANDHI S",
+      "r_votes": 80334,
+      "margin": 798
+    },
+    {
+      "ac_no": 218,
+      "ac_name": "Kovilpatti",
+      "district_name": "Thoothukudi",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "KARUNANITHI.K",
+      "w_votes": 61643,
+      "r_party": "TVK",
+      "r_cand": "BALASUBRAMANIAN.S",
+      "r_votes": 60800,
+      "margin": 843
+    },
+    {
+      "ac_no": 75,
+      "ac_name": "Vikravandi",
+      "district_name": "Villuppuram",
+      "constituency_type": "General",
+      "w_party": "PMK",
+      "w_cand": "SIVAKUMAR C",
+      "w_votes": 69727,
+      "r_party": "TVK",
+      "r_cand": "VIJAI VADIVEL A",
+      "r_votes": 68817,
+      "margin": 910
+    },
+    {
+      "ac_no": 108,
+      "ac_name": "Udhagamandalam",
+      "district_name": "The Nilgiris",
+      "constituency_type": "General",
+      "w_party": "BJP",
+      "w_cand": "BHOJARAJAN.M",
+      "w_votes": 48488,
+      "r_party": "TVK",
+      "r_cand": "IBRAHIM.R",
+      "r_votes": 47512,
+      "margin": 976
+    },
+    {
+      "ac_no": 172,
+      "ac_name": "Papanasam",
+      "district_name": "Thanjavur",
+      "constituency_type": "General",
+      "w_party": "IUML",
+      "w_cand": "A.M. SHAHJAHAN",
+      "w_votes": 69284,
+      "r_party": "TVK",
+      "r_cand": "AZARUDEEN UDUMAN ALI",
+      "r_votes": 68219,
+      "margin": 1065
+    },
+    {
+      "ac_no": 132,
+      "ac_name": "Dindigul",
+      "district_name": "Dindigul",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "SENTHILKUMAR. I.P",
+      "w_votes": 74489,
+      "r_party": "TVK",
+      "r_cand": "NAZEER RAJA. G",
+      "r_votes": 73358,
+      "margin": 1131
+    },
+    {
+      "ac_no": 216,
+      "ac_name": "Srivaikuntam",
+      "district_name": "Thoothukudi",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "SARAVANAN. G",
+      "w_votes": 58814,
+      "r_party": "AIADMK",
+      "r_cand": "SHANMUGANATHAN. S. P",
+      "r_votes": 57628,
+      "margin": 1186
+    },
+    {
+      "ac_no": 187,
+      "ac_name": "Manamadurai",
+      "district_name": "Sivaganga",
+      "constituency_type": "SC",
+      "w_party": "TVK",
+      "w_cand": "ELANGOVAN.D",
+      "w_votes": 69971,
+      "r_party": "DMK",
+      "r_cand": "TAMILARASI.A",
+      "r_votes": 68763,
+      "margin": 1208
+    },
+    {
+      "ac_no": 105,
+      "ac_name": "Anthiyur",
+      "district_name": "Erode",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "HARIBASKAR.P",
+      "w_votes": 60042,
+      "r_party": "DMK",
+      "r_cand": "SIVABALAN.M",
+      "r_votes": 58782,
+      "margin": 1260
+    },
+    {
+      "ac_no": 234,
+      "ac_name": "Killiyoor",
+      "district_name": "Kanniyakumari",
+      "constituency_type": "General",
+      "w_party": "INC",
+      "w_cand": "RAJESH KUMAR. S",
+      "w_votes": 66434,
+      "r_party": "TVK",
+      "r_cand": "SABIN. S",
+      "r_votes": 65123,
+      "margin": 1311
+    },
+    {
+      "ac_no": 138,
+      "ac_name": "Manapparai",
+      "district_name": "Tiruchirappalli",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "R. KATHIRAVAN",
+      "w_votes": 83041,
+      "r_party": "AIADMK",
+      "r_cand": "DR. PL. VIJAYAKUMAR",
+      "r_votes": 81615,
+      "margin": 1426
+    },
+    {
+      "ac_no": 181,
+      "ac_name": "Thirumayam",
+      "district_name": "Pudukkottai",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "REGUPATHY.S",
+      "w_votes": 58201,
+      "r_party": "TVK",
+      "r_cand": "CHINTHAMANI.C",
+      "r_votes": 56709,
+      "margin": 1492
+    },
+    {
+      "ac_no": 167,
+      "ac_name": "Mannargudi",
+      "district_name": "Thiruvarur",
+      "constituency_type": "General",
+      "w_party": "AMMK",
+      "w_cand": "KAMARAJ. S",
+      "w_votes": 68416,
+      "r_party": "DMK",
+      "r_cand": "RAJAA.T.R.B",
+      "r_votes": 66850,
+      "margin": 1566
+    },
+    {
+      "ac_no": 197,
+      "ac_name": "Usilampatti",
+      "district_name": "Madurai",
+      "constituency_type": "General",
+      "w_party": "TVK",
+      "w_cand": "VIJAY. M",
+      "w_votes": 65743,
+      "r_party": "AIADMK",
+      "r_cand": "MAHENDRAN. I",
+      "r_votes": 63938,
+      "margin": 1805
+    },
+    {
+      "ac_no": 135,
+      "ac_name": "Karur",
+      "district_name": "Karur",
+      "constituency_type": "General",
+      "w_party": "AIADMK",
+      "w_cand": "M.R. VIJAYABHASKAR",
+      "w_votes": 71542,
+      "r_party": "TVK",
+      "r_cand": "MATHIYALAGAN  V.P",
+      "r_votes": 69721,
+      "margin": 1821
+    },
+    {
+      "ac_no": 180,
+      "ac_name": "Pudukkottai",
+      "district_name": "Pudukkottai",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "V. MUTHURAJA",
+      "w_votes": 66825,
+      "r_party": "TVK",
+      "r_cand": "K.M. SHARIFF",
+      "r_votes": 64958,
+      "margin": 1867
+    },
+    {
+      "ac_no": 83,
+      "ac_name": "Yercaud",
+      "district_name": "Salem",
+      "constituency_type": "ST",
+      "w_party": "AIADMK",
+      "w_cand": "USHARANI. P",
+      "w_votes": 87772,
+      "r_party": "TVK",
+      "r_cand": "LAKSHMI JANARTHANAN. J",
+      "r_votes": 85583,
+      "margin": 2189
+    },
+    {
+      "ac_no": 120,
+      "ac_name": "Coimbatore (South)",
+      "district_name": "Coimbatore",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "V SENTHILBALAJI",
+      "w_votes": 59724,
+      "r_party": "TVK",
+      "r_cand": "V. SENTHILKUMAR",
+      "r_votes": 57453,
+      "margin": 2271
+    },
+    {
+      "ac_no": 77,
+      "ac_name": "Ulundurpettai",
+      "district_name": "Kallakurichi",
+      "constituency_type": "General",
+      "w_party": "DMK",
+      "w_cand": "VASANTHAVEL G R",
+      "w_votes": 98471,
+      "r_party": "AIADMK",
+      "r_cand": "KUMARAGURU R",
+      "r_votes": 96194,
+      "margin": 2277
+    }
+  ],
+  "S1_sub_1k_summary": {
+    "n_races": 15,
+    "by_winning_party": [
+      {
+        "w_party": "TVK",
+        "n": 5
+      },
+      {
+        "w_party": "AIADMK",
+        "n": 4
+      },
+      {
+        "w_party": "DMK",
+        "n": 3
+      },
+      {
+        "w_party": "PMK",
+        "n": 1
+      },
+      {
+        "w_party": "BJP",
+        "n": 1
+      },
+      {
+        "w_party": "VCK",
+        "n": 1
+      }
+    ],
+    "by_runnerup_party": [
+      {
+        "r_party": "TVK",
+        "n": 6
+      },
+      {
+        "r_party": "DMK",
+        "n": 5
+      },
+      {
+        "r_party": "AIADMK",
+        "n": 3
+      },
+      {
+        "r_party": "DMDK",
+        "n": 1
+      }
+    ]
+  },
+  "S2_top_20_blowouts": [
+    {
+      "ac_no": 86,
+      "ac_name": "Edappadi",
+      "district_name": "Salem",
+      "w_party": "AIADMK",
+      "w_cand": "EDAPPADI PALANISWAMI. K",
+      "w_votes": 148933,
+      "r_party": "IND",
+      "r_cand": "PREMKUMAR. K",
+      "r_votes": 50823,
+      "margin": 98110
+    },
+    {
+      "ac_no": 27,
+      "ac_name": "Shozhinganallur",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "ECR P SARAVANAN",
+      "w_votes": 220382,
+      "r_party": "DMK",
+      "r_cand": "S. ARAVIND RAMESH",
+      "r_votes": 123602,
+      "margin": 96780
+    },
+    {
+      "ac_no": 9,
+      "ac_name": "Madavaram",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "M.L.VIJAYPRABHU",
+      "w_votes": 190462,
+      "r_party": "DMK",
+      "r_cand": "S.SUDHARSANAM",
+      "r_votes": 95477,
+      "margin": 94985
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "Avadi",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "R.RAMESH KUMAR",
+      "w_votes": 180384,
+      "r_party": "DMK",
+      "r_cand": "S.M.NASAR",
+      "r_votes": 104073,
+      "margin": 76311
+    },
+    {
+      "ac_no": 88,
+      "ac_name": "Salem (West)",
+      "district_name": "Salem",
+      "w_party": "TVK",
+      "w_cand": "LAKSHMANAN.S",
+      "w_votes": 120407,
+      "r_party": "PMK",
+      "r_cand": "KARTHE.M",
+      "r_votes": 45540,
+      "margin": 74867
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "Poonamallee",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "PRAKASAM.R",
+      "w_votes": 161309,
+      "r_party": "DMK",
+      "r_cand": "KRISHNASWAMY.A",
+      "r_votes": 88569,
+      "margin": 72740
+    },
+    {
+      "ac_no": 113,
+      "ac_name": "Tiruppur (North)",
+      "district_name": "Tiruppur",
+      "w_party": "TVK",
+      "w_cand": "V.SATHYABAMA",
+      "w_votes": 131401,
+      "r_party": "AIADMK",
+      "r_cand": "M.S.M.ANANDAN",
+      "r_votes": 61409,
+      "margin": 69992
+    },
+    {
+      "ac_no": 179,
+      "ac_name": "Viralimalai",
+      "district_name": "Pudukkottai",
+      "w_party": "AIADMK",
+      "w_cand": "VIJAYABASKAR. C",
+      "w_votes": 105773,
+      "r_party": "TVK",
+      "r_cand": "MURUGESAN. P",
+      "r_votes": 43700,
+      "margin": 62073
+    },
+    {
+      "ac_no": 7,
+      "ac_name": "Maduravoyal",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "RHEVANTH CHARAN",
+      "w_votes": 141725,
+      "r_party": "DMK",
+      "r_cand": "GANAPATHY. K",
+      "r_votes": 80216,
+      "margin": 61509
+    },
+    {
+      "ac_no": 8,
+      "ac_name": "Ambattur",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "BALAMURUGAN.G",
+      "w_votes": 133339,
+      "r_party": "DMK",
+      "r_cand": "DR A.P. POORNIMA",
+      "r_votes": 74558,
+      "margin": 58781
+    },
+    {
+      "ac_no": 2,
+      "ac_name": "Ponneri",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "DR.RAVI.M.S",
+      "w_votes": 110439,
+      "r_party": "INC",
+      "r_cand": "DURAI CHANDRASEKAR",
+      "r_votes": 54671,
+      "margin": 55768
+    },
+    {
+      "ac_no": 30,
+      "ac_name": "Pallavaram",
+      "district_name": "Chengalpattu",
+      "w_party": "TVK",
+      "w_cand": "J.KAMATCHI",
+      "w_votes": 133611,
+      "r_party": "DMDK",
+      "r_cand": "D.MURUGESAN",
+      "r_votes": 78918,
+      "margin": 54693
+    },
+    {
+      "ac_no": 29,
+      "ac_name": "Sriperumbudur",
+      "district_name": "Kancheepuram",
+      "w_party": "TVK",
+      "w_cand": "THENNARASU.K",
+      "w_votes": 147611,
+      "r_party": "INC",
+      "r_cand": "K. SELVAPERUNTHAGAI",
+      "r_votes": 93365,
+      "margin": 54246
+    },
+    {
+      "ac_no": 12,
+      "ac_name": "Perambur",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "C. JOSEPH VIJAY",
+      "w_votes": 120365,
+      "r_party": "DMK",
+      "r_cand": "R.D. SHEKAR",
+      "r_votes": 66650,
+      "margin": 53715
+    },
+    {
+      "ac_no": 10,
+      "ac_name": "Thiruvottiyur",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "SENTHIL KUMAR. N",
+      "w_votes": 110067,
+      "r_party": "Communist Party of India (Marxist)",
+      "r_cand": "SUNDARARAJ. L",
+      "r_votes": 56503,
+      "margin": 53564
+    },
+    {
+      "ac_no": 11,
+      "ac_name": "Dr.Radhakrishnan Nagar",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "N. MARIE WILSON",
+      "w_votes": 97800,
+      "r_party": "DMK",
+      "r_cand": "J. JOHN EBENEZER",
+      "r_votes": 48132,
+      "margin": 49668
+    },
+    {
+      "ac_no": 50,
+      "ac_name": "Tirupattur",
+      "district_name": "Tirupathur",
+      "w_party": "TVK",
+      "w_cand": "DR.THIRUPATHI. N",
+      "w_votes": 105098,
+      "r_party": "DMK",
+      "r_cand": "NALLATHAMBI. A",
+      "r_votes": 56835,
+      "margin": 48263
+    },
+    {
+      "ac_no": 184,
+      "ac_name": "Karaikudi",
+      "district_name": "Sivaganga",
+      "w_party": "TVK",
+      "w_cand": "DR.PRABHU. TK",
+      "w_votes": 101358,
+      "r_party": "INC",
+      "r_cand": "MANGUDI. S",
+      "r_votes": 55284,
+      "margin": 46074
+    },
+    {
+      "ac_no": 128,
+      "ac_name": "Oddanchatram",
+      "district_name": "Dindigul",
+      "w_party": "DMK",
+      "w_cand": "SAKKARAPANI. R",
+      "w_votes": 93099,
+      "r_party": "BJP",
+      "r_cand": "VIDIYAL S. SEKAR",
+      "r_votes": 49850,
+      "margin": 43249
+    },
+    {
+      "ac_no": 42,
+      "ac_name": "Arcot",
+      "district_name": "Ranipet",
+      "w_party": "AIADMK",
+      "w_cand": "S.M.SUKUMAR",
+      "w_votes": 105608,
+      "r_party": "TVK",
+      "r_cand": "G.VIJAY MOHAN",
+      "r_votes": 62888,
+      "margin": 42720
+    }
+  ],
+  "S2_blowouts_by_party": [
+    {
+      "w_party": "TVK",
+      "n_blowouts": 13,
+      "median_blowout_margin": 61509.0
+    },
+    {
+      "w_party": "AIADMK",
+      "n_blowouts": 2,
+      "median_blowout_margin": 80091.5
+    }
+  ],
+  "S3_district_margin_summary": [
+    {
+      "district_name": "Tiruppattur",
+      "n_acs": 1,
+      "median_margin": 1.0,
+      "min_margin": 1,
+      "max_margin": 1
+    },
+    {
+      "district_name": "Karur",
+      "n_acs": 4,
+      "median_margin": 2662.0,
+      "min_margin": 579,
+      "max_margin": 19382
+    },
+    {
+      "district_name": "Kallakurichi",
+      "n_acs": 4,
+      "median_margin": 2858.0,
+      "min_margin": 798,
+      "max_margin": 4862
+    },
+    {
+      "district_name": "Villuppuram",
+      "n_acs": 7,
+      "median_margin": 4119.0,
+      "min_margin": 285,
+      "max_margin": 30041
+    },
+    {
+      "district_name": "Kanniyakumari",
+      "n_acs": 6,
+      "median_margin": 5202.0,
+      "min_margin": 214,
+      "max_margin": 20970
+    },
+    {
+      "district_name": "Krishnagiri",
+      "n_acs": 6,
+      "median_margin": 5219.0,
+      "min_margin": 138,
+      "max_margin": 27803
+    },
+    {
+      "district_name": "Tenkasi",
+      "n_acs": 5,
+      "median_margin": 6583.0,
+      "min_margin": 6253,
+      "max_margin": 10299
+    },
+    {
+      "district_name": "Thoothukudi",
+      "n_acs": 6,
+      "median_margin": 7050.0,
+      "min_margin": 843,
+      "max_margin": 37731
+    },
+    {
+      "district_name": "Vellore",
+      "n_acs": 5,
+      "median_margin": 7081.0,
+      "min_margin": 5870,
+      "max_margin": 20255
+    },
+    {
+      "district_name": "Cuddalore",
+      "n_acs": 9,
+      "median_margin": 7589.0,
+      "min_margin": 2387,
+      "max_margin": 33063
+    },
+    {
+      "district_name": "Ramanathapuram",
+      "n_acs": 4,
+      "median_margin": 8004.0,
+      "min_margin": 2513,
+      "max_margin": 16598
+    },
+    {
+      "district_name": "The Nilgiris",
+      "n_acs": 3,
+      "median_margin": 8099.0,
+      "min_margin": 976,
+      "max_margin": 22833
+    },
+    {
+      "district_name": "Theni",
+      "n_acs": 4,
+      "median_margin": 8180.0,
+      "min_margin": 751,
+      "max_margin": 19321
+    },
+    {
+      "district_name": "Erode",
+      "n_acs": 8,
+      "median_margin": 8544.0,
+      "min_margin": 1260,
+      "max_margin": 23966
+    },
+    {
+      "district_name": "Nagapattinam",
+      "n_acs": 6,
+      "median_margin": 9020.0,
+      "min_margin": 2278,
+      "max_margin": 11417
+    },
+    {
+      "district_name": "Namakkal",
+      "n_acs": 6,
+      "median_margin": 9352.0,
+      "min_margin": 308,
+      "max_margin": 28172
+    },
+    {
+      "district_name": "Virudhunagar",
+      "n_acs": 7,
+      "median_margin": 9391.0,
+      "min_margin": 4943,
+      "max_margin": 13485
+    },
+    {
+      "district_name": "Tiruvannamalai",
+      "n_acs": 8,
+      "median_margin": 9454.0,
+      "min_margin": 227,
+      "max_margin": 30465
+    },
+    {
+      "district_name": "Tiruchirappalli",
+      "n_acs": 9,
+      "median_margin": 9614.0,
+      "min_margin": 1426,
+      "max_margin": 33590
+    },
+    {
+      "district_name": "Dindigul",
+      "n_acs": 7,
+      "median_margin": 10063.0,
+      "min_margin": 693,
+      "max_margin": 43249
+    },
+    {
+      "district_name": "Coimbatore",
+      "n_acs": 10,
+      "median_margin": 10540.0,
+      "min_margin": 2271,
+      "max_margin": 42140
+    },
+    {
+      "district_name": "Pudukkottai",
+      "n_acs": 6,
+      "median_margin": 10550.0,
+      "min_margin": 1492,
+      "max_margin": 62073
+    },
+    {
+      "district_name": "Thanjavur",
+      "n_acs": 8,
+      "median_margin": 11154.0,
+      "min_margin": 679,
+      "max_margin": 35028
+    },
+    {
+      "district_name": "Tirupathur",
+      "n_acs": 4,
+      "median_margin": 11607.0,
+      "min_margin": 2982,
+      "max_margin": 48263
+    },
+    {
+      "district_name": "Tirunelveli",
+      "n_acs": 5,
+      "median_margin": 12313.0,
+      "min_margin": 10245,
+      "max_margin": 16419
+    },
+    {
+      "district_name": "Ranipet",
+      "n_acs": 4,
+      "median_margin": 14454.0,
+      "min_margin": 5686,
+      "max_margin": 42720
+    },
+    {
+      "district_name": "Salem",
+      "n_acs": 11,
+      "median_margin": 14539.0,
+      "min_margin": 2189,
+      "max_margin": 98110
+    },
+    {
+      "district_name": "Perambalur",
+      "n_acs": 2,
+      "median_margin": 14975.0,
+      "min_margin": 14393,
+      "max_margin": 15557
+    },
+    {
+      "district_name": "Sivaganga",
+      "n_acs": 3,
+      "median_margin": 15081.0,
+      "min_margin": 1208,
+      "max_margin": 46074
+    },
+    {
+      "district_name": "Thiruvarur",
+      "n_acs": 4,
+      "median_margin": 15535.0,
+      "min_margin": 1566,
+      "max_margin": 41724
+    },
+    {
+      "district_name": "Tiruppur",
+      "n_acs": 8,
+      "median_margin": 15670.0,
+      "min_margin": 2882,
+      "max_margin": 69992
+    },
+    {
+      "district_name": "Madurai",
+      "n_acs": 10,
+      "median_margin": 17292.0,
+      "min_margin": 1805,
+      "max_margin": 41553
+    },
+    {
+      "district_name": "Dharmapuri",
+      "n_acs": 5,
+      "median_margin": 20896.0,
+      "min_margin": 3165,
+      "max_margin": 39042
+    },
+    {
+      "district_name": "Chennai",
+      "n_acs": 17,
+      "median_margin": 21363.0,
+      "min_margin": 7140,
+      "max_margin": 96780
+    },
+    {
+      "district_name": "Ariyalur",
+      "n_acs": 2,
+      "median_margin": 21494.0,
+      "min_margin": 18490,
+      "max_margin": 24498
+    },
+    {
+      "district_name": "Kancheepuram",
+      "n_acs": 4,
+      "median_margin": 22548.0,
+      "min_margin": 14223,
+      "max_margin": 54246
+    },
+    {
+      "district_name": "Chengalpattu",
+      "n_acs": 6,
+      "median_margin": 35631.0,
+      "min_margin": 5668,
+      "max_margin": 54693
+    },
+    {
+      "district_name": "Thiruvallur",
+      "n_acs": 10,
+      "median_margin": 57274.0,
+      "min_margin": 5793,
+      "max_margin": 94985
+    }
+  ],
+  "S4_enp_distribution": {
+    "median_enp": 3.24,
+    "min_enp": 2.2,
+    "max_enp": 6.6,
+    "top_10_most_fragmented_acs": [
+      {
+        "ac_no": 232,
+        "sum_sq": 0.15147126,
+        "enp": 6.6
+      },
+      {
+        "ac_no": 164,
+        "sum_sq": 0.17250174000000001,
+        "enp": 5.8
+      },
+      {
+        "ac_no": 212,
+        "sum_sq": 0.18225604999999998,
+        "enp": 5.49
+      },
+      {
+        "ac_no": 127,
+        "sum_sq": 0.20502629000000003,
+        "enp": 4.88
+      },
+      {
+        "ac_no": 178,
+        "sum_sq": 0.20797695,
+        "enp": 4.81
+      },
+      {
+        "ac_no": 197,
+        "sum_sq": 0.24258042999999999,
+        "enp": 4.12
+      },
+      {
+        "ac_no": 227,
+        "sum_sq": 0.24683406000000002,
+        "enp": 4.05
+      },
+      {
+        "ac_no": 219,
+        "sum_sq": 0.24841647000000003,
+        "enp": 4.03
+      },
+      {
+        "ac_no": 111,
+        "sum_sq": 0.24972019999999995,
+        "enp": 4.0
+      },
+      {
+        "ac_no": 204,
+        "sum_sq": 0.25176314000000005,
+        "enp": 3.97
+      }
+    ],
+    "top_10_most_consolidated_acs": [
+      {
+        "ac_no": 12,
+        "sum_sq": 0.4555303,
+        "enp": 2.2
+      },
+      {
+        "ac_no": 86,
+        "sum_sq": 0.4014352299999999,
+        "enp": 2.49
+      },
+      {
+        "ac_no": 140,
+        "sum_sq": 0.38921843999999994,
+        "enp": 2.57
+      },
+      {
+        "ac_no": 141,
+        "sum_sq": 0.3859073700000001,
+        "enp": 2.59
+      },
+      {
+        "ac_no": 11,
+        "sum_sq": 0.3847224099999999,
+        "enp": 2.6
+      },
+      {
+        "ac_no": 6,
+        "sum_sq": 0.37757515999999997,
+        "enp": 2.65
+      },
+      {
+        "ac_no": 13,
+        "sum_sq": 0.37665508,
+        "enp": 2.65
+      },
+      {
+        "ac_no": 23,
+        "sum_sq": 0.3779848900000001,
+        "enp": 2.65
+      },
+      {
+        "ac_no": 5,
+        "sum_sq": 0.37595897,
+        "enp": 2.66
+      },
+      {
+        "ac_no": 9,
+        "sum_sq": 0.37442167,
+        "enp": 2.67
+      }
+    ]
+  },
+  "S4_three_corner_summary": {
+    "all_top3_above_20pct": 180,
+    "all_top3_above_25pct": 113,
+    "all_top3_above_30pct": 19
+  },
+  "S5_round1_vs_final_diff": {
+    "n_acs_where_round1_leader_did_not_win": 82,
+    "examples": [
+      {
+        "ac_no": 74,
+        "round1_leader": "VIJAYASURESHBABU",
+        "final_winner": "LAKSHMANAN R"
+      },
+      {
+        "ac_no": 35,
+        "round1_leader": "EZHIL KATHARINE EZHILMALAI",
+        "final_winner": "MARAGATHAM KUMARAVEL.K"
+      },
+      {
+        "ac_no": 43,
+        "round1_leader": "P.KARTHIKEYAN",
+        "final_winner": "M.M.VINOTH KANNAN"
+      },
+      {
+        "ac_no": 207,
+        "round1_leader": "KARTHIK KUMAR. K",
+        "final_winner": "RAMACHANDRAN. K.K.S.S.R"
+      },
+      {
+        "ac_no": 42,
+        "round1_leader": "G.VIJAY MOHAN",
+        "final_winner": "S.M.SUKUMAR"
+      },
+      {
+        "ac_no": 137,
+        "round1_leader": "G.BALASUBRAMANI",
+        "final_winner": "SURIYANUR. A. CHANDRAN"
+      },
+      {
+        "ac_no": 211,
+        "round1_leader": "GBS K.NAGENDRAN",
+        "final_winner": "KATHARBATCHA MUTHURAMALINGAM"
+      },
+      {
+        "ac_no": 69,
+        "round1_leader": "RANI. P",
+        "final_winner": "AMBETHKUMAR. S"
+      },
+      {
+        "ac_no": 177,
+        "round1_leader": "GOVI.ELANGO",
+        "final_winner": "ASHOKKUMAR. N"
+      },
+      {
+        "ac_no": 172,
+        "round1_leader": "DORAI. SHANMUGA PRABU",
+        "final_winner": "A.M. SHAHJAHAN"
+      },
+      {
+        "ac_no": 37,
+        "round1_leader": "V. SOMASUNDARAM",
+        "final_winner": "R.V. RANJITHKUMAR"
+      },
+      {
+        "ac_no": 52,
+        "round1_leader": "D. MATHIAZHAGAN",
+        "final_winner": "E.C. GOVINDARASAN"
+      },
+      {
+        "ac_no": 205,
+        "round1_leader": "RAJENTHRABHALAJI K T",
+        "final_winner": "KEERTHANA S"
+      },
+      {
+        "ac_no": 117,
+        "round1_leader": "ARUNKUMAR PRG",
+        "final_winner": "KANIMOZHI SANTHOSH"
+      },
+      {
+        "ac_no": 217,
+        "round1_leader": "DR.K. KRISHNASAMY",
+        "final_winner": "P .MATHANRAJA"
+      },
+      {
+        "ac_no": 48,
+        "round1_leader": "IMTHIYAZ PANDARATTUDU ABDU",
+        "final_winner": "VILWANATHAN. A.C."
+      },
+      {
+        "ac_no": 116,
+        "round1_leader": "V.P.KANDASAMY",
+        "final_winner": "NM.SUKUMAR"
+      },
+      {
+        "ac_no": 47,
+        "round1_leader": "SENDHIL KUMAR.G",
+        "final_winner": "SYED FAROOQ BASHA SSB"
+      },
+      {
+        "ac_no": 58,
+        "round1_leader": "SELVAM. V.",
+        "final_winner": "GAJENDRAN. S."
+      },
+      {
+        "ac_no": 123,
+        "round1_leader": "POLLACHI V. JAYARAMAN",
+        "final_winner": "K. NITHYANANDHAN"
+      }
+    ]
+  },
+  "S6_postal_share_per_ac": {
+    "median_postal_pct": 0.998,
+    "min_postal_pct": 0.34,
+    "max_postal_pct": 2.253,
+    "top_10_highest_postal_share_acs": [
+      {
+        "ac_no": 59,
+        "evm_ac": 233205,
+        "postal_ac": 5374,
+        "postal_share_pct": 2.253
+      },
+      {
+        "ac_no": 61,
+        "evm_ac": 215306,
+        "postal_ac": 4736,
+        "postal_share_pct": 2.152
+      },
+      {
+        "ac_no": 60,
+        "evm_ac": 231851,
+        "postal_ac": 4770,
+        "postal_share_pct": 2.016
+      },
+      {
+        "ac_no": 95,
+        "evm_ac": 185047,
+        "postal_ac": 3798,
+        "postal_share_pct": 2.011
+      },
+      {
+        "ac_no": 145,
+        "evm_ac": 185532,
+        "postal_ac": 3609,
+        "postal_share_pct": 1.908
+      },
+      {
+        "ac_no": 233,
+        "evm_ac": 171599,
+        "postal_ac": 3328,
+        "postal_share_pct": 1.903
+      },
+      {
+        "ac_no": 155,
+        "evm_ac": 186834,
+        "postal_ac": 3544,
+        "postal_share_pct": 1.862
+      },
+      {
+        "ac_no": 220,
+        "evm_ac": 186313,
+        "postal_ac": 3482,
+        "postal_share_pct": 1.835
+      },
+      {
+        "ac_no": 226,
+        "evm_ac": 177321,
+        "postal_ac": 3299,
+        "postal_share_pct": 1.826
+      },
+      {
+        "ac_no": 219,
+        "evm_ac": 192952,
+        "postal_ac": 3528,
+        "postal_share_pct": 1.796
+      }
+    ],
+    "top_10_lowest_postal_share_acs": [
+      {
+        "ac_no": 18,
+        "evm_ac": 99283,
+        "postal_ac": 339,
+        "postal_share_pct": 0.34
+      },
+      {
+        "ac_no": 10,
+        "evm_ac": 206375,
+        "postal_ac": 713,
+        "postal_share_pct": 0.344
+      },
+      {
+        "ac_no": 11,
+        "evm_ac": 180530,
+        "postal_ac": 676,
+        "postal_share_pct": 0.373
+      },
+      {
+        "ac_no": 8,
+        "evm_ac": 258991,
+        "postal_ac": 995,
+        "postal_share_pct": 0.383
+      },
+      {
+        "ac_no": 7,
+        "evm_ac": 292510,
+        "postal_ac": 1182,
+        "postal_share_pct": 0.402
+      },
+      {
+        "ac_no": 27,
+        "evm_ac": 445292,
+        "postal_ac": 2003,
+        "postal_share_pct": 0.448
+      },
+      {
+        "ac_no": 2,
+        "evm_ac": 225676,
+        "postal_ac": 1143,
+        "postal_share_pct": 0.504
+      },
+      {
+        "ac_no": 9,
+        "evm_ac": 360146,
+        "postal_ac": 1852,
+        "postal_share_pct": 0.512
+      },
+      {
+        "ac_no": 113,
+        "evm_ac": 262103,
+        "postal_ac": 1354,
+        "postal_share_pct": 0.514
+      },
+      {
+        "ac_no": 122,
+        "evm_ac": 266406,
+        "postal_ac": 1511,
+        "postal_share_pct": 0.564
+      }
+    ]
+  },
+  "S6_tvk_postal_gap_per_ac": {
+    "median_gap_pct": -9.94,
+    "top_10_worst_postal_for_tvk": [
+      {
+        "ac_no": 7,
+        "tvk_evm_share": 48.348090663567056,
+        "tvk_postal_share": 25.549915397631132,
+        "postal_minus_evm_pct": -22.8
+      },
+      {
+        "ac_no": 25,
+        "tvk_evm_share": 46.723875747770926,
+        "tvk_postal_share": 24.449506454062263,
+        "postal_minus_evm_pct": -22.27
+      },
+      {
+        "ac_no": 22,
+        "tvk_evm_share": 44.19702985883958,
+        "tvk_postal_share": 21.978851963746223,
+        "postal_minus_evm_pct": -22.22
+      },
+      {
+        "ac_no": 13,
+        "tvk_evm_share": 45.2945014337173,
+        "tvk_postal_share": 23.10012062726176,
+        "postal_minus_evm_pct": -22.19
+      },
+      {
+        "ac_no": 31,
+        "tvk_evm_share": 42.808044852471326,
+        "tvk_postal_share": 21.52317880794702,
+        "postal_minus_evm_pct": -21.28
+      },
+      {
+        "ac_no": 118,
+        "tvk_evm_share": 41.08115820544146,
+        "tvk_postal_share": 19.8798470780994,
+        "postal_minus_evm_pct": -21.2
+      },
+      {
+        "ac_no": 99,
+        "tvk_evm_share": 43.93462055759455,
+        "tvk_postal_share": 22.857142857142858,
+        "postal_minus_evm_pct": -21.08
+      },
+      {
+        "ac_no": 117,
+        "tvk_evm_share": 40.40916607345157,
+        "tvk_postal_share": 19.50067476383266,
+        "postal_minus_evm_pct": -20.91
+      },
+      {
+        "ac_no": 30,
+        "tvk_evm_share": 47.236139892695945,
+        "tvk_postal_share": 26.437399247716282,
+        "postal_minus_evm_pct": -20.8
+      },
+      {
+        "ac_no": 27,
+        "tvk_evm_share": 49.36244082534606,
+        "tvk_postal_share": 28.70693959061408,
+        "postal_minus_evm_pct": -20.66
+      }
+    ],
+    "top_10_best_postal_for_tvk": [
+      {
+        "ac_no": 42,
+        "tvk_evm_share": 27.78300281256158,
+        "tvk_postal_share": 34.09272581934452,
+        "postal_minus_evm_pct": 6.31
+      },
+      {
+        "ac_no": 198,
+        "tvk_evm_share": 29.745092649107523,
+        "tvk_postal_share": 34.381939304219095,
+        "postal_minus_evm_pct": 4.64
+      },
+      {
+        "ac_no": 219,
+        "tvk_evm_share": 29.64156888759899,
+        "tvk_postal_share": 33.50340136054422,
+        "postal_minus_evm_pct": 3.86
+      },
+      {
+        "ac_no": 196,
+        "tvk_evm_share": 26.273517438662118,
+        "tvk_postal_share": 29.986684420772303,
+        "postal_minus_evm_pct": 3.71
+      },
+      {
+        "ac_no": 197,
+        "tvk_evm_share": 29.29352846353082,
+        "tvk_postal_share": 32.77153558052434,
+        "postal_minus_evm_pct": 3.48
+      },
+      {
+        "ac_no": 44,
+        "tvk_evm_share": 29.24794079583627,
+        "tvk_postal_share": 30.057042562527425,
+        "postal_minus_evm_pct": 0.81
+      },
+      {
+        "ac_no": 75,
+        "tvk_evm_share": 32.885922248035435,
+        "tvk_postal_share": 33.318098720292504,
+        "postal_minus_evm_pct": 0.43
+      },
+      {
+        "ac_no": 190,
+        "tvk_evm_share": 33.79906781835286,
+        "tvk_postal_share": 33.785140562249,
+        "postal_minus_evm_pct": -0.01
+      },
+      {
+        "ac_no": 204,
+        "tvk_evm_share": 26.931378537975974,
+        "tvk_postal_share": 25.893635571054926,
+        "postal_minus_evm_pct": -1.04
+      },
+      {
+        "ac_no": 131,
+        "tvk_evm_share": 27.18718305887898,
+        "tvk_postal_share": 25.972313777191825,
+        "postal_minus_evm_pct": -1.21
+      }
+    ]
+  },
+  "S7_vote_efficiency": [
+    {
+      "party_norm": "TVK",
+      "total_votes_party": 17226209,
+      "n_acs_contested": 233,
+      "statewide_vote_pct": 34.92,
+      "seats_won": 108,
+      "win_rate": 46.4,
+      "votes_per_seat": 159502.0
+    },
+    {
+      "party_norm": "DMK",
+      "total_votes_party": 11929144,
+      "n_acs_contested": 176,
+      "statewide_vote_pct": 24.19,
+      "seats_won": 59,
+      "win_rate": 33.5,
+      "votes_per_seat": 202189.0
+    },
+    {
+      "party_norm": "AIADMK",
+      "total_votes_party": 10462146,
+      "n_acs_contested": 172,
+      "statewide_vote_pct": 21.21,
+      "seats_won": 47,
+      "win_rate": 27.3,
+      "votes_per_seat": 222599.0
+    },
+    {
+      "party_norm": "NTK",
+      "total_votes_party": 1972537,
+      "n_acs_contested": 234,
+      "statewide_vote_pct": 4.0,
+      "seats_won": 0,
+      "win_rate": 0.0,
+      "votes_per_seat": Infinity
+    },
+    {
+      "party_norm": "INC",
+      "total_votes_party": 1661312,
+      "n_acs_contested": 28,
+      "statewide_vote_pct": 3.37,
+      "seats_won": 5,
+      "win_rate": 17.9,
+      "votes_per_seat": 332262.0
+    },
+    {
+      "party_norm": "BJP",
+      "total_votes_party": 1467024,
+      "n_acs_contested": 33,
+      "statewide_vote_pct": 2.97,
+      "seats_won": 1,
+      "win_rate": 3.0,
+      "votes_per_seat": 1467024.0
+    },
+    {
+      "party_norm": "PMK",
+      "total_votes_party": 1070745,
+      "n_acs_contested": 18,
+      "statewide_vote_pct": 2.17,
+      "seats_won": 4,
+      "win_rate": 22.2,
+      "votes_per_seat": 267686.0
+    },
+    {
+      "party_norm": "DMDK",
+      "total_votes_party": 589500,
+      "n_acs_contested": 10,
+      "statewide_vote_pct": 1.2,
+      "seats_won": 1,
+      "win_rate": 10.0,
+      "votes_per_seat": 589500.0
+    },
+    {
+      "party_norm": "VCK",
+      "total_votes_party": 540056,
+      "n_acs_contested": 8,
+      "statewide_vote_pct": 1.09,
+      "seats_won": 2,
+      "win_rate": 25.0,
+      "votes_per_seat": 270028.0
+    },
+    {
+      "party_norm": "IND",
+      "total_votes_party": 524744,
+      "n_acs_contested": 232,
+      "statewide_vote_pct": 1.06,
+      "seats_won": 0,
+      "win_rate": 0.0,
+      "votes_per_seat": Infinity
+    },
+    {
+      "party_norm": "AMMK",
+      "total_votes_party": 425345,
+      "n_acs_contested": 11,
+      "statewide_vote_pct": 0.86,
+      "seats_won": 1,
+      "win_rate": 9.1,
+      "votes_per_seat": 425345.0
+    },
+    {
+      "party_norm": "CPI",
+      "total_votes_party": 326488,
+      "n_acs_contested": 5,
+      "statewide_vote_pct": 0.66,
+      "seats_won": 2,
+      "win_rate": 40.0,
+      "votes_per_seat": 163244.0
+    },
+    {
+      "party_norm": "Communist Party of India (Marxist)",
+      "total_votes_party": 293817,
+      "n_acs_contested": 5,
+      "statewide_vote_pct": 0.6,
+      "seats_won": 2,
+      "win_rate": 40.0,
+      "votes_per_seat": 146908.0
+    },
+    {
+      "party_norm": "NOTA",
+      "total_votes_party": 199801,
+      "n_acs_contested": 234,
+      "statewide_vote_pct": 0.41,
+      "seats_won": 0,
+      "win_rate": 0.0,
+      "votes_per_seat": Infinity
+    },
+    {
+      "party_norm": "IUML",
+      "total_votes_party": 142465,
+      "n_acs_contested": 2,
+      "statewide_vote_pct": 0.29,
+      "seats_won": 2,
+      "win_rate": 100.0,
+      "votes_per_seat": 71232.0
+    }
+  ],
+  "S7_wasted_votes_by_party": [
+    {
+      "party_norm": "DMK",
+      "wasted_votes": 7627583
+    },
+    {
+      "party_norm": "TVK",
+      "wasted_votes": 7587869
+    },
+    {
+      "party_norm": "AIADMK",
+      "wasted_votes": 6589489
+    },
+    {
+      "party_norm": "NTK",
+      "wasted_votes": 1972537
+    },
+    {
+      "party_norm": "BJP",
+      "wasted_votes": 1418536
+    },
+    {
+      "party_norm": "INC",
+      "wasted_votes": 1329825
+    },
+    {
+      "party_norm": "PMK",
+      "wasted_votes": 740112
+    },
+    {
+      "party_norm": "IND",
+      "wasted_votes": 524744
+    },
+    {
+      "party_norm": "DMDK",
+      "wasted_votes": 520149
+    },
+    {
+      "party_norm": "VCK",
+      "wasted_votes": 391044
+    },
+    {
+      "party_norm": "AMMK",
+      "wasted_votes": 356929
+    },
+    {
+      "party_norm": "NOTA",
+      "wasted_votes": 199801
+    },
+    {
+      "party_norm": "CPI",
+      "wasted_votes": 174143
+    },
+    {
+      "party_norm": "Communist Party of India (Marxist)",
+      "wasted_votes": 168771
+    },
+    {
+      "party_norm": "All India Puratchi Thalaivar Makkal Munnettra Kazhagam",
+      "wasted_votes": 133473
+    }
+  ],
+  "S8_dmk_deep": {
+    "n_contested": 176,
+    "n_won": 59,
+    "median_pct_won": 36.21,
+    "median_pct_lost": 30.03,
+    "top_10_strongest_dmk_2026": [
+      {
+        "ac_no": 128,
+        "ac_name": "ODDANCHATRAM",
+        "candidate": "SAKKARAPANI. R",
+        "pct_votes": 46.17,
+        "total_votes": 93099
+      },
+      {
+        "ac_no": 18,
+        "ac_name": "HARBOUR",
+        "candidate": "P K SEKARBABU",
+        "pct_votes": 45.43,
+        "total_votes": 45254
+      },
+      {
+        "ac_no": 140,
+        "ac_name": "TIRUCHIRAPPALLI",
+        "candidate": "K.N.NEHRU",
+        "pct_votes": 44.94,
+        "total_votes": 88235
+      },
+      {
+        "ac_no": 129,
+        "ac_name": "ATHOOR",
+        "candidate": "I. PERIASAMY",
+        "pct_votes": 44.79,
+        "total_votes": 106240
+      },
+      {
+        "ac_no": 19,
+        "ac_name": "CHEPAUK-THIRUVALLIKENI",
+        "candidate": "UDHAYANIDHI STALIN",
+        "pct_votes": 44.76,
+        "total_votes": 62992
+      },
+      {
+        "ac_no": 175,
+        "ac_name": "ORATHANADU",
+        "candidate": "R. VAITHILINGAM",
+        "pct_votes": 44.42,
+        "total_votes": 86759
+      },
+      {
+        "ac_no": 226,
+        "ac_name": "PALAYAMKOTTAI",
+        "candidate": "M.ABDUL WAHAB",
+        "pct_votes": 44.15,
+        "total_votes": 79744
+      },
+      {
+        "ac_no": 109,
+        "ac_name": "GUDALUR",
+        "candidate": "DHRAVIDAMANI.M",
+        "pct_votes": 43.37,
+        "total_votes": 65590
+      },
+      {
+        "ac_no": 168,
+        "ac_name": "THIRUVARUR",
+        "candidate": "KALAIVANAN POONDI  K",
+        "pct_votes": 42.87,
+        "total_votes": 93408
+      },
+      {
+        "ac_no": 208,
+        "ac_name": "TIRUCHULI",
+        "candidate": "THANGAM THENARASU",
+        "pct_votes": 41.43,
+        "total_votes": 75085
+      }
+    ],
+    "top_10_weakest_dmk_2026": [
+      {
+        "ac_no": 86,
+        "ac_name": "EDAPPADI",
+        "candidate": "KASI. C",
+        "pct_votes": 17.04
+      },
+      {
+        "ac_no": 97,
+        "ac_name": "KUMARAPALAYAM",
+        "candidate": "S.BALU",
+        "pct_votes": 19.48
+      },
+      {
+        "ac_no": 179,
+        "ac_name": "VIRALIMALAI",
+        "candidate": "CHELLAPANDIYAN. K.K",
+        "pct_votes": 19.81
+      },
+      {
+        "ac_no": 42,
+        "ac_name": "ARCOT",
+        "candidate": "J.L.ESWARAPPAN",
+        "pct_votes": 21.63
+      },
+      {
+        "ac_no": 57,
+        "ac_name": "PALACODU",
+        "candidate": "DR. DNV SENTHILKUMAR. S.",
+        "pct_votes": 22.22
+      },
+      {
+        "ac_no": 94,
+        "ac_name": "NAMAKKAL",
+        "candidate": "RANI P",
+        "pct_votes": 24.88
+      },
+      {
+        "ac_no": 138,
+        "ac_name": "MANAPPARAI",
+        "candidate": "P. ABDUL SAMED",
+        "pct_votes": 25.44
+      },
+      {
+        "ac_no": 96,
+        "ac_name": "TIRUCHENGODU",
+        "candidate": "ESWARAN E R",
+        "pct_votes": 25.88
+      },
+      {
+        "ac_no": 104,
+        "ac_name": "BHAVANI",
+        "candidate": "CHANDRASEKAR. K.A",
+        "pct_votes": 25.96
+      },
+      {
+        "ac_no": 115,
+        "ac_name": "PALLADAM",
+        "candidate": "K.SELVARAJ",
+        "pct_votes": 26.12
+      }
+    ]
+  },
+  "S8_dmk_biggest_wins": [
+    {
+      "ac_no": 128,
+      "ac_name": "Oddanchatram",
+      "district_name": "Dindigul",
+      "w_cand": "SAKKARAPANI. R",
+      "w_votes": 93099,
+      "r_party": "BJP",
+      "margin": 43249
+    },
+    {
+      "ac_no": 175,
+      "ac_name": "Orathanadu",
+      "district_name": "Thanjavur",
+      "w_cand": "R. VAITHILINGAM",
+      "w_votes": 86759,
+      "r_party": "TVK",
+      "margin": 35028
+    },
+    {
+      "ac_no": 196,
+      "ac_name": "Thirumangalam",
+      "district_name": "Madurai",
+      "w_cand": "MANIMARAN.M",
+      "w_votes": 88291,
+      "r_party": "AIADMK",
+      "margin": 23807
+    },
+    {
+      "ac_no": 109,
+      "ac_name": "Gudalur",
+      "district_name": "The Nilgiris",
+      "w_cand": "DHRAVIDAMANI.M",
+      "w_votes": 65590,
+      "r_party": "AIADMK",
+      "margin": 22833
+    },
+    {
+      "ac_no": 129,
+      "ac_name": "Athoor",
+      "district_name": "Dindigul",
+      "w_cand": "I. PERIASAMY",
+      "w_votes": 106240,
+      "r_party": "TVK",
+      "margin": 22368
+    },
+    {
+      "ac_no": 134,
+      "ac_name": "Aravakurichi",
+      "district_name": "Karur",
+      "w_cand": "ELANGO. R",
+      "w_votes": 70827,
+      "r_party": "TVK",
+      "margin": 19382
+    },
+    {
+      "ac_no": 168,
+      "ac_name": "Thiruvarur",
+      "district_name": "Thiruvarur",
+      "w_cand": "KALAIVANAN POONDI  K",
+      "w_votes": 93408,
+      "r_party": "TVK",
+      "margin": 18148
+    },
+    {
+      "ac_no": 212,
+      "ac_name": "Mudhukulathur",
+      "district_name": "Ramanathapuram",
+      "w_cand": "R.S.RAJAKANNAPPAN",
+      "w_votes": 68003,
+      "r_party": "TVK",
+      "margin": 16598
+    },
+    {
+      "ac_no": 126,
+      "ac_name": "Madathukulam",
+      "district_name": "Tiruppur",
+      "w_cand": "R JAYARAMAKRISHNAN",
+      "w_votes": 70458,
+      "r_party": "AMMK",
+      "margin": 15968
+    },
+    {
+      "ac_no": 148,
+      "ac_name": "Kunnam",
+      "district_name": "Perambalur",
+      "w_cand": "SIVASANKAR. S.S",
+      "w_votes": 87237,
+      "r_party": "AIADMK",
+      "margin": 15557
+    }
+  ],
+  "S8_dmk_biggest_losses": [
+    {
+      "ac_no": 27,
+      "ac_name": "Shozhinganallur",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "ECR P SARAVANAN",
+      "w_votes": 220382,
+      "r_cand": "S. ARAVIND RAMESH",
+      "r_votes": 123602,
+      "margin": 96780
+    },
+    {
+      "ac_no": 9,
+      "ac_name": "Madavaram",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "M.L.VIJAYPRABHU",
+      "w_votes": 190462,
+      "r_cand": "S.SUDHARSANAM",
+      "r_votes": 95477,
+      "margin": 94985
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "Avadi",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "R.RAMESH KUMAR",
+      "w_votes": 180384,
+      "r_cand": "S.M.NASAR",
+      "r_votes": 104073,
+      "margin": 76311
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "Poonamallee",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "PRAKASAM.R",
+      "w_votes": 161309,
+      "r_cand": "KRISHNASWAMY.A",
+      "r_votes": 88569,
+      "margin": 72740
+    },
+    {
+      "ac_no": 7,
+      "ac_name": "Maduravoyal",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "RHEVANTH CHARAN",
+      "w_votes": 141725,
+      "r_cand": "GANAPATHY. K",
+      "r_votes": 80216,
+      "margin": 61509
+    },
+    {
+      "ac_no": 8,
+      "ac_name": "Ambattur",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "BALAMURUGAN.G",
+      "w_votes": 133339,
+      "r_cand": "DR A.P. POORNIMA",
+      "r_votes": 74558,
+      "margin": 58781
+    },
+    {
+      "ac_no": 12,
+      "ac_name": "Perambur",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "C. JOSEPH VIJAY",
+      "w_votes": 120365,
+      "r_cand": "R.D. SHEKAR",
+      "r_votes": 66650,
+      "margin": 53715
+    },
+    {
+      "ac_no": 11,
+      "ac_name": "Dr.Radhakrishnan Nagar",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "N. MARIE WILSON",
+      "w_votes": 97800,
+      "r_cand": "J. JOHN EBENEZER",
+      "r_votes": 48132,
+      "margin": 49668
+    },
+    {
+      "ac_no": 50,
+      "ac_name": "Tirupattur",
+      "district_name": "Tirupathur",
+      "w_party": "TVK",
+      "w_cand": "DR.THIRUPATHI. N",
+      "w_votes": 105098,
+      "r_cand": "NALLATHAMBI. A",
+      "r_votes": 56835,
+      "margin": 48263
+    },
+    {
+      "ac_no": 169,
+      "ac_name": "Nannilam",
+      "district_name": "Thiruvarur",
+      "w_party": "AIADMK",
+      "w_cand": "KAMARAJ. R",
+      "w_votes": 103462,
+      "r_cand": "MOHAMED MUBARAK",
+      "r_votes": 61738,
+      "margin": 41724
+    }
+  ],
+  "S9_aiadmk_deep": {
+    "n_contested": 172,
+    "n_won": 47,
+    "median_pct_won": 36.28,
+    "median_pct_lost": 26.98,
+    "top_10_strongest": [
+      {
+        "ac_no": 86,
+        "ac_name": "EDAPPADI",
+        "candidate": "EDAPPADI PALANISWAMI. K",
+        "pct_votes": 57.67
+      },
+      {
+        "ac_no": 179,
+        "ac_name": "VIRALIMALAI",
+        "candidate": "VIJAYABASKAR. C",
+        "pct_votes": 51.87
+      },
+      {
+        "ac_no": 42,
+        "ac_name": "ARCOT",
+        "candidate": "S.M.SUKUMAR",
+        "pct_votes": 46.77
+      },
+      {
+        "ac_no": 57,
+        "ac_name": "PALACODU",
+        "candidate": "ANBALAGAN. K.P.",
+        "pct_votes": 45.64
+      },
+      {
+        "ac_no": 169,
+        "ac_name": "NANNILAM",
+        "candidate": "KAMARAJ. R",
+        "pct_votes": 44.7
+      },
+      {
+        "ac_no": 71,
+        "ac_name": "MAILAM",
+        "candidate": "SHANMUGAM C VE",
+        "pct_votes": 43.52
+      },
+      {
+        "ac_no": 60,
+        "ac_name": "PAPPIREDDIPATTI",
+        "candidate": "MARAGATHAM VETRIVEL",
+        "pct_votes": 43.03
+      },
+      {
+        "ac_no": 65,
+        "ac_name": "KALASAPAKKAM",
+        "candidate": "AGRI KRISHNAMURTHY. S S",
+        "pct_votes": 41.86
+      },
+      {
+        "ac_no": 84,
+        "ac_name": "OMALUR",
+        "candidate": "MANI. R",
+        "pct_votes": 41.4
+      },
+      {
+        "ac_no": 64,
+        "ac_name": "KILPENNATHUR",
+        "candidate": "RAMACHANDRAN.S",
+        "pct_votes": 41.18
+      }
+    ],
+    "top_10_weakest": [
+      {
+        "ac_no": 13,
+        "ac_name": "KOLATHUR",
+        "candidate": "P. SANTHANA KRISHNAN",
+        "pct_votes": 10.01
+      },
+      {
+        "ac_no": 141,
+        "ac_name": "TIRUCHIRAPPALLI",
+        "candidate": "G. RAJASEKARAN",
+        "pct_votes": 10.8
+      },
+      {
+        "ac_no": 226,
+        "ac_name": "PALAYAMKOTTAI",
+        "candidate": "SYED SULTHAN SAMSUDEEN",
+        "pct_votes": 10.92
+      },
+      {
+        "ac_no": 189,
+        "ac_name": "MADURAI EAST",
+        "candidate": "MAHENDRAN K",
+        "pct_votes": 11.42
+      },
+      {
+        "ac_no": 19,
+        "ac_name": "CHEPAUK-THIRUVALLIKENI",
+        "candidate": "AADIRAJARAM",
+        "pct_votes": 11.73
+      },
+      {
+        "ac_no": 214,
+        "ac_name": "THOOTHUKKUDI",
+        "candidate": "CHELLAPANDIAN S.T.",
+        "pct_votes": 12.8
+      },
+      {
+        "ac_no": 201,
+        "ac_name": "CUMBUM",
+        "candidate": "JAKKAIYAN S.T.K.",
+        "pct_votes": 12.97
+      },
+      {
+        "ac_no": 14,
+        "ac_name": "VILLIVAKKAM",
+        "candidate": "VIJAYAKUMAR  S.R",
+        "pct_votes": 13.67
+      },
+      {
+        "ac_no": 10,
+        "ac_name": "THIRUVOTTIYUR",
+        "candidate": "KUPPAN. K",
+        "pct_votes": 13.68
+      },
+      {
+        "ac_no": 129,
+        "ac_name": "ATHOOR",
+        "candidate": "A. VISWANATHAN",
+        "pct_votes": 13.69
+      }
+    ]
+  },
+  "S9_aiadmk_biggest_wins": [
+    {
+      "ac_no": 86,
+      "ac_name": "Edappadi",
+      "district_name": "Salem",
+      "w_cand": "EDAPPADI PALANISWAMI. K",
+      "w_votes": 148933,
+      "r_party": "IND",
+      "margin": 98110
+    },
+    {
+      "ac_no": 179,
+      "ac_name": "Viralimalai",
+      "district_name": "Pudukkottai",
+      "w_cand": "VIJAYABASKAR. C",
+      "w_votes": 105773,
+      "r_party": "TVK",
+      "margin": 62073
+    },
+    {
+      "ac_no": 42,
+      "ac_name": "Arcot",
+      "district_name": "Ranipet",
+      "w_cand": "S.M.SUKUMAR",
+      "w_votes": 105608,
+      "r_party": "TVK",
+      "margin": 42720
+    },
+    {
+      "ac_no": 169,
+      "ac_name": "Nannilam",
+      "district_name": "Thiruvarur",
+      "w_cand": "KAMARAJ. R",
+      "w_votes": 103462,
+      "r_party": "DMK",
+      "margin": 41724
+    },
+    {
+      "ac_no": 57,
+      "ac_name": "Palacode",
+      "district_name": "Dharmapuri",
+      "w_cand": "ANBALAGAN. K.P.",
+      "w_votes": 102807,
+      "r_party": "TVK",
+      "margin": 39042
+    },
+    {
+      "ac_no": 60,
+      "ac_name": "Pappireddipatti",
+      "district_name": "Dharmapuri",
+      "w_cand": "MARAGATHAM VETRIVEL",
+      "w_votes": 101829,
+      "r_party": "DMK",
+      "margin": 33114
+    },
+    {
+      "ac_no": 64,
+      "ac_name": "Kilpennathur",
+      "district_name": "Tiruvannamalai",
+      "w_cand": "RAMACHANDRAN.S",
+      "w_votes": 90503,
+      "r_party": "DMK",
+      "margin": 30465
+    },
+    {
+      "ac_no": 71,
+      "ac_name": "Mailam",
+      "district_name": "Villuppuram",
+      "w_cand": "SHANMUGAM C VE",
+      "w_votes": 82353,
+      "r_party": "TVK",
+      "margin": 30041
+    },
+    {
+      "ac_no": 55,
+      "ac_name": "Hosur",
+      "district_name": "Krishnagiri",
+      "w_cand": "BALAKRISHNAREDDY. P",
+      "w_votes": 109867,
+      "r_party": "TVK",
+      "margin": 27803
+    },
+    {
+      "ac_no": 65,
+      "ac_name": "Kalasapakkam",
+      "district_name": "Tiruvannamalai",
+      "w_cand": "AGRI KRISHNAMURTHY. S S",
+      "w_votes": 89629,
+      "r_party": "DMK",
+      "margin": 26740
+    }
+  ],
+  "S10_tvk_deep": {
+    "n_contested": 233,
+    "n_won": 108,
+    "median_pct_won": 40.52,
+    "median_pct_lost": 29.8,
+    "top_15_strongest_tvk": [
+      {
+        "ac_no": 12,
+        "ac_name": "PERAMBUR",
+        "candidate": "C. JOSEPH VIJAY",
+        "pct_votes": 58.89,
+        "total_votes": 120365
+      },
+      {
+        "ac_no": 11,
+        "ac_name": "DR.RADHAKRISHNAN NAGAR",
+        "candidate": "N. MARIE WILSON",
+        "pct_votes": 53.97,
+        "total_votes": 97800
+      },
+      {
+        "ac_no": 10,
+        "ac_name": "THIRUVOTTIYUR",
+        "candidate": "SENTHIL KUMAR. N",
+        "pct_votes": 53.15,
+        "total_votes": 110067
+      },
+      {
+        "ac_no": 9,
+        "ac_name": "MADAVARAM",
+        "candidate": "M.L.VIJAYPRABHU",
+        "pct_votes": 52.61,
+        "total_votes": 190462
+      },
+      {
+        "ac_no": 5,
+        "ac_name": "POONAMALLEE",
+        "candidate": "PRAKASAM.R",
+        "pct_votes": 52.22,
+        "total_votes": 161309
+      },
+      {
+        "ac_no": 6,
+        "ac_name": "AVADI",
+        "candidate": "R.RAMESH KUMAR",
+        "pct_votes": 52.13,
+        "total_votes": 180384
+      },
+      {
+        "ac_no": 50,
+        "ac_name": "TIRUPPATTUR",
+        "candidate": "DR.THIRUPATHI. N",
+        "pct_votes": 51.79,
+        "total_votes": 105098
+      },
+      {
+        "ac_no": 88,
+        "ac_name": "SALEM",
+        "candidate": "LAKSHMANAN.S",
+        "pct_votes": 51.37,
+        "total_votes": 120407
+      },
+      {
+        "ac_no": 8,
+        "ac_name": "AMBATTUR",
+        "candidate": "BALAMURUGAN.G",
+        "pct_votes": 51.29,
+        "total_votes": 133339
+      },
+      {
+        "ac_no": 23,
+        "ac_name": "SAIDAPET",
+        "candidate": "ARUL PRAKASAM. M",
+        "pct_votes": 50.63,
+        "total_votes": 81205
+      },
+      {
+        "ac_no": 141,
+        "ac_name": "TIRUCHIRAPPALLI",
+        "candidate": "C. JOSEPH VIJAY",
+        "pct_votes": 50.07,
+        "total_votes": 91381
+      },
+      {
+        "ac_no": 113,
+        "ac_name": "TIRUPPUR",
+        "candidate": "V.SATHYABAMA",
+        "pct_votes": 49.88,
+        "total_votes": 131401
+      },
+      {
+        "ac_no": 27,
+        "ac_name": "SHOZHINGANALLUR",
+        "candidate": "ECR P SARAVANAN",
+        "pct_votes": 49.27,
+        "total_votes": 220382
+      },
+      {
+        "ac_no": 214,
+        "ac_name": "THOOTHUKKUDI",
+        "candidate": "SRINATH",
+        "pct_votes": 49.11,
+        "total_votes": 100536
+      },
+      {
+        "ac_no": 2,
+        "ac_name": "PONNERI",
+        "candidate": "DR.RAVI.M.S",
+        "pct_votes": 48.69,
+        "total_votes": 110439
+      }
+    ],
+    "top_15_closest_tvk_losses": [
+      {
+        "ac_no": 76,
+        "ac_name": "Tirukkoyilur",
+        "district_name": "Villuppuram",
+        "w_party": "AIADMK",
+        "w_cand": "PALANISAMY S",
+        "r_cand": "VIJAY R BARANIBALAAJI",
+        "margin": 285
+      },
+      {
+        "ac_no": 137,
+        "ac_name": "Kulithalai",
+        "district_name": "Karur",
+        "w_party": "DMK",
+        "w_cand": "SURIYANUR. A. CHANDRAN",
+        "r_cand": "G.BALASUBRAMANI",
+        "margin": 579
+      },
+      {
+        "ac_no": 127,
+        "ac_name": "Palani",
+        "district_name": "Dindigul",
+        "w_party": "AIADMK",
+        "w_cand": "RAVIMANOHARAN. K",
+        "r_cand": "DR. PRAVEEN KUMAR. M",
+        "margin": 693
+      },
+      {
+        "ac_no": 218,
+        "ac_name": "Kovilpatti",
+        "district_name": "Thoothukudi",
+        "w_party": "DMK",
+        "w_cand": "KARUNANITHI.K",
+        "r_cand": "BALASUBRAMANIAN.S",
+        "margin": 843
+      },
+      {
+        "ac_no": 75,
+        "ac_name": "Vikravandi",
+        "district_name": "Villuppuram",
+        "w_party": "PMK",
+        "w_cand": "SIVAKUMAR C",
+        "r_cand": "VIJAI VADIVEL A",
+        "margin": 910
+      },
+      {
+        "ac_no": 108,
+        "ac_name": "Udhagamandalam",
+        "district_name": "The Nilgiris",
+        "w_party": "BJP",
+        "w_cand": "BHOJARAJAN.M",
+        "r_cand": "IBRAHIM.R",
+        "margin": 976
+      },
+      {
+        "ac_no": 172,
+        "ac_name": "Papanasam",
+        "district_name": "Thanjavur",
+        "w_party": "IUML",
+        "w_cand": "A.M. SHAHJAHAN",
+        "r_cand": "AZARUDEEN UDUMAN ALI",
+        "margin": 1065
+      },
+      {
+        "ac_no": 132,
+        "ac_name": "Dindigul",
+        "district_name": "Dindigul",
+        "w_party": "DMK",
+        "w_cand": "SENTHILKUMAR. I.P",
+        "r_cand": "NAZEER RAJA. G",
+        "margin": 1131
+      },
+      {
+        "ac_no": 234,
+        "ac_name": "Killiyoor",
+        "district_name": "Kanniyakumari",
+        "w_party": "INC",
+        "w_cand": "RAJESH KUMAR. S",
+        "r_cand": "SABIN. S",
+        "margin": 1311
+      },
+      {
+        "ac_no": 181,
+        "ac_name": "Thirumayam",
+        "district_name": "Pudukkottai",
+        "w_party": "DMK",
+        "w_cand": "REGUPATHY.S",
+        "r_cand": "CHINTHAMANI.C",
+        "margin": 1492
+      },
+      {
+        "ac_no": 135,
+        "ac_name": "Karur",
+        "district_name": "Karur",
+        "w_party": "AIADMK",
+        "w_cand": "M.R. VIJAYABHASKAR",
+        "r_cand": "MATHIYALAGAN  V.P",
+        "margin": 1821
+      },
+      {
+        "ac_no": 180,
+        "ac_name": "Pudukkottai",
+        "district_name": "Pudukkottai",
+        "w_party": "DMK",
+        "w_cand": "V. MUTHURAJA",
+        "r_cand": "K.M. SHARIFF",
+        "margin": 1867
+      },
+      {
+        "ac_no": 83,
+        "ac_name": "Yercaud",
+        "district_name": "Salem",
+        "w_party": "AIADMK",
+        "w_cand": "USHARANI. P",
+        "r_cand": "LAKSHMI JANARTHANAN. J",
+        "margin": 2189
+      },
+      {
+        "ac_no": 120,
+        "ac_name": "Coimbatore (South)",
+        "district_name": "Coimbatore",
+        "w_party": "DMK",
+        "w_cand": "V SENTHILBALAJI",
+        "r_cand": "V. SENTHILKUMAR",
+        "margin": 2271
+      },
+      {
+        "ac_no": 164,
+        "ac_name": "Kilvelur",
+        "district_name": "Nagapattinam",
+        "w_party": "Communist Party of India (Marxist)",
+        "w_cand": "LATHA. T",
+        "r_cand": "SENTHIL PANDIAN. P",
+        "margin": 2278
+      }
+    ],
+    "tvk_50pct_plus_acs": 11
+  },
+  "S10_tvk_biggest_wins": [
+    {
+      "ac_no": 27,
+      "ac_name": "Shozhinganallur",
+      "district_name": "Chennai",
+      "w_cand": "ECR P SARAVANAN",
+      "w_votes": 220382,
+      "r_party": "DMK",
+      "margin": 96780
+    },
+    {
+      "ac_no": 9,
+      "ac_name": "Madavaram",
+      "district_name": "Thiruvallur",
+      "w_cand": "M.L.VIJAYPRABHU",
+      "w_votes": 190462,
+      "r_party": "DMK",
+      "margin": 94985
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "Avadi",
+      "district_name": "Thiruvallur",
+      "w_cand": "R.RAMESH KUMAR",
+      "w_votes": 180384,
+      "r_party": "DMK",
+      "margin": 76311
+    },
+    {
+      "ac_no": 88,
+      "ac_name": "Salem (West)",
+      "district_name": "Salem",
+      "w_cand": "LAKSHMANAN.S",
+      "w_votes": 120407,
+      "r_party": "PMK",
+      "margin": 74867
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "Poonamallee",
+      "district_name": "Thiruvallur",
+      "w_cand": "PRAKASAM.R",
+      "w_votes": 161309,
+      "r_party": "DMK",
+      "margin": 72740
+    },
+    {
+      "ac_no": 113,
+      "ac_name": "Tiruppur (North)",
+      "district_name": "Tiruppur",
+      "w_cand": "V.SATHYABAMA",
+      "w_votes": 131401,
+      "r_party": "AIADMK",
+      "margin": 69992
+    },
+    {
+      "ac_no": 7,
+      "ac_name": "Maduravoyal",
+      "district_name": "Thiruvallur",
+      "w_cand": "RHEVANTH CHARAN",
+      "w_votes": 141725,
+      "r_party": "DMK",
+      "margin": 61509
+    },
+    {
+      "ac_no": 8,
+      "ac_name": "Ambattur",
+      "district_name": "Thiruvallur",
+      "w_cand": "BALAMURUGAN.G",
+      "w_votes": 133339,
+      "r_party": "DMK",
+      "margin": 58781
+    },
+    {
+      "ac_no": 2,
+      "ac_name": "Ponneri",
+      "district_name": "Thiruvallur",
+      "w_cand": "DR.RAVI.M.S",
+      "w_votes": 110439,
+      "r_party": "INC",
+      "margin": 55768
+    },
+    {
+      "ac_no": 30,
+      "ac_name": "Pallavaram",
+      "district_name": "Chengalpattu",
+      "w_cand": "J.KAMATCHI",
+      "w_votes": 133611,
+      "r_party": "DMDK",
+      "margin": 54693
+    },
+    {
+      "ac_no": 29,
+      "ac_name": "Sriperumbudur",
+      "district_name": "Kancheepuram",
+      "w_cand": "THENNARASU.K",
+      "w_votes": 147611,
+      "r_party": "INC",
+      "margin": 54246
+    },
+    {
+      "ac_no": 12,
+      "ac_name": "Perambur",
+      "district_name": "Chennai",
+      "w_cand": "C. JOSEPH VIJAY",
+      "w_votes": 120365,
+      "r_party": "DMK",
+      "margin": 53715
+    },
+    {
+      "ac_no": 10,
+      "ac_name": "Thiruvottiyur",
+      "district_name": "Thiruvallur",
+      "w_cand": "SENTHIL KUMAR. N",
+      "w_votes": 110067,
+      "r_party": "Communist Party of India (Marxist)",
+      "margin": 53564
+    },
+    {
+      "ac_no": 11,
+      "ac_name": "Dr.Radhakrishnan Nagar",
+      "district_name": "Chennai",
+      "w_cand": "N. MARIE WILSON",
+      "w_votes": 97800,
+      "r_party": "DMK",
+      "margin": 49668
+    },
+    {
+      "ac_no": 50,
+      "ac_name": "Tirupattur",
+      "district_name": "Tirupathur",
+      "w_cand": "DR.THIRUPATHI. N",
+      "w_votes": 105098,
+      "r_party": "DMK",
+      "margin": 48263
+    }
+  ],
+  "S10_tvk_50pct_winners": [
+    {
+      "ac_no": 12,
+      "ac_name": "PERAMBUR",
+      "candidate": "C. JOSEPH VIJAY",
+      "pct_votes": 58.89,
+      "total_votes": 120365
+    },
+    {
+      "ac_no": 11,
+      "ac_name": "DR.RADHAKRISHNAN NAGAR",
+      "candidate": "N. MARIE WILSON",
+      "pct_votes": 53.97,
+      "total_votes": 97800
+    },
+    {
+      "ac_no": 10,
+      "ac_name": "THIRUVOTTIYUR",
+      "candidate": "SENTHIL KUMAR. N",
+      "pct_votes": 53.15,
+      "total_votes": 110067
+    },
+    {
+      "ac_no": 9,
+      "ac_name": "MADAVARAM",
+      "candidate": "M.L.VIJAYPRABHU",
+      "pct_votes": 52.61,
+      "total_votes": 190462
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "POONAMALLEE",
+      "candidate": "PRAKASAM.R",
+      "pct_votes": 52.22,
+      "total_votes": 161309
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "AVADI",
+      "candidate": "R.RAMESH KUMAR",
+      "pct_votes": 52.13,
+      "total_votes": 180384
+    },
+    {
+      "ac_no": 50,
+      "ac_name": "TIRUPPATTUR",
+      "candidate": "DR.THIRUPATHI. N",
+      "pct_votes": 51.79,
+      "total_votes": 105098
+    },
+    {
+      "ac_no": 88,
+      "ac_name": "SALEM",
+      "candidate": "LAKSHMANAN.S",
+      "pct_votes": 51.37,
+      "total_votes": 120407
+    },
+    {
+      "ac_no": 8,
+      "ac_name": "AMBATTUR",
+      "candidate": "BALAMURUGAN.G",
+      "pct_votes": 51.29,
+      "total_votes": 133339
+    },
+    {
+      "ac_no": 23,
+      "ac_name": "SAIDAPET",
+      "candidate": "ARUL PRAKASAM. M",
+      "pct_votes": 50.63,
+      "total_votes": 81205
+    },
+    {
+      "ac_no": 141,
+      "ac_name": "TIRUCHIRAPPALLI",
+      "candidate": "C. JOSEPH VIJAY",
+      "pct_votes": 50.07,
+      "total_votes": 91381
+    }
+  ],
+  "S11_bjp_contests": [
+    {
+      "ac_no": 56,
+      "ac_name": "THALLI",
+      "candidate": "DR.NAGESH KUMAR. C",
+      "pct_votes": 35.48,
+      "total_votes": 73043,
+      "won_by": "CPI"
+    },
+    {
+      "ac_no": 108,
+      "ac_name": "UDHAGAMANDALAM",
+      "candidate": "BHOJARAJAN.M",
+      "pct_votes": 32.61,
+      "total_votes": 48488,
+      "won_by": "BJP"
+    },
+    {
+      "ac_no": 100,
+      "ac_name": "MODAKKURICHI",
+      "candidate": "S.KIRTHIKA",
+      "pct_votes": 30.55,
+      "total_votes": 58285,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 220,
+      "ac_name": "VASUDEVANALLUR",
+      "candidate": "ANANTHAN AYYASAMY",
+      "pct_votes": 29.75,
+      "total_votes": 56462,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 112,
+      "ac_name": "AVANASHI",
+      "candidate": "DR. L. MURUGAN",
+      "pct_votes": 29.72,
+      "total_votes": 68836,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 92,
+      "ac_name": "RASIPURAM",
+      "candidate": "PREMKUMAR S D",
+      "pct_votes": 29.46,
+      "total_votes": 60297,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 178,
+      "ac_name": "GANDHARVAKOTTAI",
+      "candidate": "C. UTHAYAKUMAR",
+      "pct_votes": 28.49,
+      "total_votes": 47756,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 204,
+      "ac_name": "SATTUR",
+      "candidate": "NAINAR NAGENTHRAN",
+      "pct_votes": 28.21,
+      "total_votes": 56071,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 231,
+      "ac_name": "COLACHAL",
+      "candidate": "SIVAKUMAR. T",
+      "pct_votes": 27.33,
+      "total_votes": 54384,
+      "won_by": "INC"
+    },
+    {
+      "ac_no": 230,
+      "ac_name": "NAGERCOIL",
+      "candidate": "GANDHI M R",
+      "pct_votes": 26.67,
+      "total_votes": 52355,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 228,
+      "ac_name": "RADHAPURAM",
+      "candidate": "BALAKRISHNAN.S.P",
+      "pct_votes": 26.33,
+      "total_votes": 52637,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 233,
+      "ac_name": "VILAVANCODE",
+      "candidate": "VIJAYADHARANI S",
+      "pct_votes": 26.07,
+      "total_votes": 45604,
+      "won_by": "INC"
+    },
+    {
+      "ac_no": 128,
+      "ac_name": "ODDANCHATRAM",
+      "candidate": "VIDIYAL S. SEKAR",
+      "pct_votes": 24.72,
+      "total_votes": 49850,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 232,
+      "ac_name": "PADMANABHAPURAM",
+      "candidate": "RAMESH. P",
+      "pct_votes": 24.53,
+      "total_votes": 44293,
+      "won_by": "Communist Party of India (Marxist)"
+    },
+    {
+      "ac_no": 211,
+      "ac_name": "RAMANATHAPURAM",
+      "candidate": "GBS K.NAGENDRAN",
+      "pct_votes": 24.3,
+      "total_votes": 57730,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 118,
+      "ac_name": "COIMBATORE",
+      "candidate": "VANATHI SRINIVASAN",
+      "pct_votes": 21.99,
+      "total_votes": 49722,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 192,
+      "ac_name": "MADURAI SOUTH",
+      "candidate": "RAAMA SREENIVASAN",
+      "pct_votes": 21.98,
+      "total_votes": 31100,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 180,
+      "ac_name": "PUDUKKOTTAI",
+      "candidate": "N. RAMACHANDRAN",
+      "pct_votes": 21.58,
+      "total_votes": 41089,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 25,
+      "ac_name": "MYLAPORE",
+      "candidate": "DR. TAMILISAI SOUNDARARAJAN",
+      "pct_votes": 21.47,
+      "total_votes": 32328,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 187,
+      "ac_name": "MANAMADURAI",
+      "candidate": "BALAGANAPATHY.V",
+      "pct_votes": 20.42,
+      "total_votes": 42610,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 202,
+      "ac_name": "RAJAPALAYAM",
+      "candidate": "PRISCILLA PANDIAN. J",
+      "pct_votes": 19.84,
+      "total_votes": 36318,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 114,
+      "ac_name": "TIRUPPUR",
+      "candidate": "THANGARAJ. S",
+      "pct_votes": 19.25,
+      "total_votes": 34617,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 171,
+      "ac_name": "KUMBAKONAM",
+      "candidate": "ASHOKKUMAR R",
+      "pct_votes": 19.25,
+      "total_votes": 40103,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 215,
+      "ac_name": "TIRUCHENDUR",
+      "candidate": "K R M RADHAKRISHNAN",
+      "pct_votes": 18.36,
+      "total_votes": 34159,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 234,
+      "ac_name": "KILLIYOOR",
+      "candidate": "NIVIN SIMON. J",
+      "pct_votes": 17.5,
+      "total_votes": 31070,
+      "won_by": "INC"
+    },
+    {
+      "ac_no": 99,
+      "ac_name": "ERODE",
+      "candidate": "M. YUVARAJA",
+      "pct_votes": 17.25,
+      "total_votes": 38185,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 183,
+      "ac_name": "ARANTHANGI",
+      "candidate": "KAVITHA SRIKANTH",
+      "pct_votes": 17.21,
+      "total_votes": 31456,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 168,
+      "ac_name": "THIRUVARUR",
+      "candidate": "CHANDRASEKARAN  GOVI",
+      "pct_votes": 16.7,
+      "total_votes": 36387,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 63,
+      "ac_name": "TIRUVANNAMALAI",
+      "candidate": "ELUMALAI. C",
+      "pct_votes": 15.58,
+      "total_votes": 34280,
+      "won_by": "DMK"
+    },
+    {
+      "ac_no": 41,
+      "ac_name": "RANIPET",
+      "candidate": "V.M. KARTHIKEYAN",
+      "pct_votes": 14.5,
+      "total_votes": 32060,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 174,
+      "ac_name": "THANJAVUR",
+      "candidate": "KARUPPU MURUGANANTHAM",
+      "pct_votes": 13.48,
+      "total_votes": 26790,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 185,
+      "ac_name": "TIRUPPATTUR",
+      "candidate": "THIRUMARAN. K.C",
+      "pct_votes": 13.47,
+      "total_votes": 29054,
+      "won_by": "TVK"
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "AVADI",
+      "candidate": "RAJASIMHA MAHENDRA",
+      "pct_votes": 11.45,
+      "total_votes": 39605,
+      "won_by": "TVK"
+    }
+  ],
+  "S11_smaller_parties_winners": [
+    {
+      "ac_no": 47,
+      "ac_name": "VANIYAMBADI",
+      "winner": "SYED FAROOQ BASHA SSB",
+      "winner_party_norm": "IUML",
+      "winner_pct": 34.43
+    },
+    {
+      "ac_no": 56,
+      "ac_name": "THALLI",
+      "winner": "RAMACHANDRAN. T",
+      "winner_party_norm": "CPI",
+      "winner_pct": 38.02
+    },
+    {
+      "ac_no": 59,
+      "ac_name": "DHARMAPURI",
+      "winner": "SOWMIYA ANBUMANI",
+      "winner_party_norm": "PMK",
+      "winner_pct": 39.28
+    },
+    {
+      "ac_no": 70,
+      "ac_name": "GINGEE",
+      "winner": "GANESHKUMAR A",
+      "winner_party_norm": "PMK",
+      "winner_pct": 36.1
+    },
+    {
+      "ac_no": 72,
+      "ac_name": "TINDIVANAM",
+      "winner": "VANNI ARASU",
+      "winner_party_norm": "VCK",
+      "winner_pct": 32.56
+    },
+    {
+      "ac_no": 75,
+      "ac_name": "VIKRAVANDI",
+      "winner": "SIVAKUMAR C",
+      "winner_party_norm": "PMK",
+      "winner_pct": 33.33
+    },
+    {
+      "ac_no": 108,
+      "ac_name": "UDHAGAMANDALAM",
+      "winner": "BHOJARAJAN.M",
+      "winner_party_norm": "BJP",
+      "winner_pct": 32.61
+    },
+    {
+      "ac_no": 150,
+      "ac_name": "JAYANKONDAM",
+      "winner": "VAITHILINGAM G.",
+      "winner_party_norm": "PMK",
+      "winner_pct": 38.94
+    },
+    {
+      "ac_no": 152,
+      "ac_name": "VRIDDHACHALAM",
+      "winner": "PREMALLATHA VIJAYAKANT",
+      "winner_party_norm": "DMDK",
+      "winner_pct": 33.15
+    },
+    {
+      "ac_no": 159,
+      "ac_name": "KATTUMANNARKOIL",
+      "winner": "L.E. JOTHIMANI",
+      "winner_party_norm": "VCK",
+      "winner_pct": 45.33
+    },
+    {
+      "ac_no": 161,
+      "ac_name": "MAYILADUTHURAI",
+      "winner": "JAMAL MOHAMED YOUNOOS. Y.N",
+      "winner_party_norm": "INC",
+      "winner_pct": 36.09
+    },
+    {
+      "ac_no": 164,
+      "ac_name": "KILVELUR",
+      "winner": "LATHA. T",
+      "winner_party_norm": "Communist Party of India (Marxist)",
+      "winner_pct": 37.0
+    },
+    {
+      "ac_no": 166,
+      "ac_name": "THIRUTHURAIPOONDI",
+      "winner": "MARIMUTHU.K",
+      "winner_party_norm": "CPI",
+      "winner_pct": 38.77
+    },
+    {
+      "ac_no": 167,
+      "ac_name": "MANNARGUDI",
+      "winner": "KAMARAJ. S",
+      "winner_party_norm": "AMMK",
+      "winner_pct": 35.25
+    },
+    {
+      "ac_no": 172,
+      "ac_name": "PAPANASAM",
+      "winner": "A.M. SHAHJAHAN",
+      "winner_party_norm": "IUML",
+      "winner_pct": 33.35
+    },
+    {
+      "ac_no": 188,
+      "ac_name": "MELUR",
+      "winner": "P.VISWANATHAN",
+      "winner_party_norm": "INC",
+      "winner_pct": 31.5
+    },
+    {
+      "ac_no": 231,
+      "ac_name": "COLACHAL",
+      "winner": "THARAHAI CUTHBERT",
+      "winner_party_norm": "INC",
+      "winner_pct": 33.27
+    },
+    {
+      "ac_no": 232,
+      "ac_name": "PADMANABHAPURAM",
+      "winner": "CHELLASWAMY. R",
+      "winner_party_norm": "Communist Party of India (Marxist)",
+      "winner_pct": 38.18
+    },
+    {
+      "ac_no": 233,
+      "ac_name": "VILAVANCODE",
+      "winner": "PRAVEEN T.T",
+      "winner_party_norm": "INC",
+      "winner_pct": 40.45
+    },
+    {
+      "ac_no": 234,
+      "ac_name": "KILLIYOOR",
+      "winner": "RAJESH KUMAR. S",
+      "winner_party_norm": "INC",
+      "winner_pct": 37.42
+    }
+  ],
+  "S12_reserved_winners_by_party": [
+    {
+      "winner_party_norm": "TVK",
+      "seats_won": 23
+    },
+    {
+      "winner_party_norm": "AIADMK",
+      "seats_won": 9
+    },
+    {
+      "winner_party_norm": "DMK",
+      "seats_won": 9
+    },
+    {
+      "winner_party_norm": "VCK",
+      "seats_won": 2
+    },
+    {
+      "winner_party_norm": "CPI",
+      "seats_won": 1
+    }
+  ],
+  "S12_reserved_winners_full_list": [
+    {
+      "ac_no": 2,
+      "ac_name": "PONNERI",
+      "cons_fix": "SC",
+      "winner": "DR.RAVI.M.S",
+      "winner_party_norm": "TVK",
+      "winner_pct": 48.69
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "POONAMALLEE",
+      "cons_fix": "SC",
+      "winner": "PRAKASAM.R",
+      "winner_party_norm": "TVK",
+      "winner_pct": 52.22
+    },
+    {
+      "ac_no": 15,
+      "ac_name": "THIRU-VI-KA-NAGAR",
+      "cons_fix": "SC",
+      "winner": "M. R. PALLAVI",
+      "winner_party_norm": "TVK",
+      "winner_pct": 48.04
+    },
+    {
+      "ac_no": 29,
+      "ac_name": "SRIPERUMBUDUR",
+      "cons_fix": "SC",
+      "winner": "THENNARASU.K",
+      "winner_party_norm": "TVK",
+      "winner_pct": 44.58
+    },
+    {
+      "ac_no": 34,
+      "ac_name": "CHEYYUR",
+      "cons_fix": "SC",
+      "winner": "RAJASEKAR. E",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 34.02
+    },
+    {
+      "ac_no": 35,
+      "ac_name": "MADURANTAKAM",
+      "cons_fix": "SC",
+      "winner": "MARAGATHAM KUMARAVEL.K",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 34.95
+    },
+    {
+      "ac_no": 38,
+      "ac_name": "ARAKKONAM",
+      "cons_fix": "SC",
+      "winner": "V. GANDHIRAJ",
+      "winner_party_norm": "TVK",
+      "winner_pct": 40.46
+    },
+    {
+      "ac_no": 45,
+      "ac_name": "KILVAITHINANKUPPAM",
+      "cons_fix": "SC",
+      "winner": "THENRAL KUMAR. E",
+      "winner_party_norm": "TVK",
+      "winner_pct": 39.13
+    },
+    {
+      "ac_no": 46,
+      "ac_name": "GUDIYATTAM",
+      "cons_fix": "SC",
+      "winner": "K.SINDU",
+      "winner_party_norm": "TVK",
+      "winner_pct": 36.17
+    },
+    {
+      "ac_no": 51,
+      "ac_name": "UTHANGARAI",
+      "cons_fix": "SC",
+      "winner": "N ELAIYARAJA",
+      "winner_party_norm": "TVK",
+      "winner_pct": 34.16
+    },
+    {
+      "ac_no": 61,
+      "ac_name": "HARUR",
+      "cons_fix": "SC",
+      "winner": "SAMPATHKUMAR. V",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 34.32
+    },
+    {
+      "ac_no": 62,
+      "ac_name": "CHENGAM",
+      "cons_fix": "SC",
+      "winner": "S.VELU",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 36.15
+    },
+    {
+      "ac_no": 69,
+      "ac_name": "VANDAVASI",
+      "cons_fix": "SC",
+      "winner": "AMBETHKUMAR. S",
+      "winner_party_norm": "DMK",
+      "winner_pct": 33.37
+    },
+    {
+      "ac_no": 72,
+      "ac_name": "TINDIVANAM",
+      "cons_fix": "SC",
+      "winner": "VANNI ARASU",
+      "winner_party_norm": "VCK",
+      "winner_pct": 32.56
+    },
+    {
+      "ac_no": 73,
+      "ac_name": "VANUR",
+      "cons_fix": "SC",
+      "winner": "GOWTHAM D",
+      "winner_party_norm": "DMK",
+      "winner_pct": 35.85
+    },
+    {
+      "ac_no": 80,
+      "ac_name": "KALLAKURICHI",
+      "cons_fix": "SC",
+      "winner": "ARUL VIGNESH C",
+      "winner_party_norm": "TVK",
+      "winner_pct": 32.5
+    },
+    {
+      "ac_no": 81,
+      "ac_name": "GANGAVALLI",
+      "cons_fix": "SC",
+      "winner": "NALLATHAMBI. A",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 37.2
+    },
+    {
+      "ac_no": 82,
+      "ac_name": "ATTUR",
+      "cons_fix": "SC",
+      "winner": "JAYASANKARAN. A.P.",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 38.81
+    },
+    {
+      "ac_no": 83,
+      "ac_name": "YERCAUD",
+      "cons_fix": "SC",
+      "winner": "USHARANI. P",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 34.61
+    },
+    {
+      "ac_no": 92,
+      "ac_name": "RASIPURAM",
+      "cons_fix": "SC",
+      "winner": "LOGESH TAMILSELVAN D",
+      "winner_party_norm": "TVK",
+      "winner_pct": 36.55
+    },
+    {
+      "ac_no": 93,
+      "ac_name": "SENTHAMANGALAM",
+      "cons_fix": "SC",
+      "winner": "P CHANDRASEKAR",
+      "winner_party_norm": "TVK",
+      "winner_pct": 32.82
+    },
+    {
+      "ac_no": 101,
+      "ac_name": "DHARAPURAM",
+      "cons_fix": "SC",
+      "winner": "SATHYABAMA.P",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 40.56
+    },
+    {
+      "ac_no": 107,
+      "ac_name": "BHAVANISAGAR",
+      "cons_fix": "SC",
+      "winner": "V.P.TAMILSELVI",
+      "winner_party_norm": "TVK",
+      "winner_pct": 33.73
+    },
+    {
+      "ac_no": 109,
+      "ac_name": "GUDALUR",
+      "cons_fix": "SC",
+      "winner": "DHRAVIDAMANI.M",
+      "winner_party_norm": "DMK",
+      "winner_pct": 43.37
+    },
+    {
+      "ac_no": 112,
+      "ac_name": "AVANASHI",
+      "cons_fix": "SC",
+      "winner": "KAMALI.S",
+      "winner_party_norm": "TVK",
+      "winner_pct": 36.36
+    },
+    {
+      "ac_no": 124,
+      "ac_name": "VALPARAI",
+      "cons_fix": "SC",
+      "winner": "KUTTY (ALIAS) SUDHAKAR. A",
+      "winner_party_norm": "DMK",
+      "winner_pct": 36.34
+    },
+    {
+      "ac_no": 130,
+      "ac_name": "NILAKKOTTAI",
+      "cons_fix": "SC",
+      "winner": "AYYANAR.R",
+      "winner_party_norm": "TVK",
+      "winner_pct": 34.71
+    },
+    {
+      "ac_no": 136,
+      "ac_name": "KRISHNARAYAPURAM",
+      "cons_fix": "SC",
+      "winner": "SATHYA. M",
+      "winner_party_norm": "TVK",
+      "winner_pct": 32.94
+    },
+    {
+      "ac_no": 146,
+      "ac_name": "THURAIYUR",
+      "cons_fix": "SC",
+      "winner": "RAVISANKAR.M",
+      "winner_party_norm": "TVK",
+      "winner_pct": 35.93
+    },
+    {
+      "ac_no": 147,
+      "ac_name": "PERAMBALUR",
+      "cons_fix": "SC",
+      "winner": "SIVAKUMAR. K",
+      "winner_party_norm": "TVK",
+      "winner_pct": 35.83
+    },
+    {
+      "ac_no": 151,
+      "ac_name": "TITTAKUDI",
+      "cons_fix": "SC",
+      "winner": "GANESAN C.V",
+      "winner_party_norm": "DMK",
+      "winner_pct": 35.91
+    },
+    {
+      "ac_no": 159,
+      "ac_name": "KATTUMANNARKOIL",
+      "cons_fix": "SC",
+      "winner": "L.E. JOTHIMANI",
+      "winner_party_norm": "VCK",
+      "winner_pct": 45.33
+    },
+    {
+      "ac_no": 160,
+      "ac_name": "SIRKAZHI",
+      "cons_fix": "SC",
+      "winner": "SENTHILSELVAN.R",
+      "winner_party_norm": "DMK",
+      "winner_pct": 35.64
+    },
+    {
+      "ac_no": 166,
+      "ac_name": "THIRUTHURAIPOONDI",
+      "cons_fix": "SC",
+      "winner": "MARIMUTHU.K",
+      "winner_party_norm": "CPI",
+      "winner_pct": 38.77
+    },
+    {
+      "ac_no": 170,
+      "ac_name": "THIRUVIDAIMARUDUR",
+      "cons_fix": "SC",
+      "winner": "GOVI.CHEZHIAAN",
+      "winner_party_norm": "DMK",
+      "winner_pct": 38.26
+    },
+    {
+      "ac_no": 178,
+      "ac_name": "GANDHARVAKOTTAI",
+      "cons_fix": "SC",
+      "winner": "N. SUBRAMANIAN",
+      "winner_party_norm": "TVK",
+      "winner_pct": 35.08
+    },
+    {
+      "ac_no": 187,
+      "ac_name": "MANAMADURAI",
+      "cons_fix": "SC",
+      "winner": "ELANGOVAN.D",
+      "winner_party_norm": "TVK",
+      "winner_pct": 33.54
+    },
+    {
+      "ac_no": 190,
+      "ac_name": "SHOLAVANDAN",
+      "cons_fix": "SC",
+      "winner": "KARUPPAIAH.M.V",
+      "winner_party_norm": "TVK",
+      "winner_pct": 33.8
+    },
+    {
+      "ac_no": 199,
+      "ac_name": "PERIYAKULAM",
+      "cons_fix": "SC",
+      "winner": "SABARI IYNGARAN G.",
+      "winner_party_norm": "TVK",
+      "winner_pct": 40.56
+    },
+    {
+      "ac_no": 203,
+      "ac_name": "SRIVILLIPUTHUR",
+      "cons_fix": "SC",
+      "winner": "KARTHIK.A",
+      "winner_party_norm": "TVK",
+      "winner_pct": 33.93
+    },
+    {
+      "ac_no": 209,
+      "ac_name": "PARAMAKUDI",
+      "cons_fix": "SC",
+      "winner": "ADVOCATE. KATHIRAVAN. K.K",
+      "winner_party_norm": "DMK",
+      "winner_pct": 31.18
+    },
+    {
+      "ac_no": 217,
+      "ac_name": "OTTAPIDARAM",
+      "cons_fix": "SC",
+      "winner": "P .MATHANRAJA",
+      "winner_party_norm": "TVK",
+      "winner_pct": 41.62
+    },
+    {
+      "ac_no": 219,
+      "ac_name": "SANKARANKOVIL",
+      "cons_fix": "SC",
+      "winner": "DR. DHILIPAN JAISHANKAR",
+      "winner_party_norm": "AIADMK",
+      "winner_pct": 33.01
+    },
+    {
+      "ac_no": 220,
+      "ac_name": "VASUDEVANALLUR",
+      "cons_fix": "SC",
+      "winner": "E. RAJA",
+      "winner_party_norm": "DMK",
+      "winner_pct": 33.22
+    }
+  ],
+  "S12_tvk_reserved_wins_with_margins": [
+    {
+      "ac_no": 5,
+      "ac_name": "Poonamallee",
+      "cons_fix": "SC",
+      "w_cand": "PRAKASAM.R",
+      "w_votes": 161309,
+      "r_party": "DMK",
+      "r_cand": "KRISHNASWAMY.A",
+      "margin": 72740
+    },
+    {
+      "ac_no": 2,
+      "ac_name": "Ponneri",
+      "cons_fix": "SC",
+      "w_cand": "DR.RAVI.M.S",
+      "w_votes": 110439,
+      "r_party": "INC",
+      "r_cand": "DURAI CHANDRASEKAR",
+      "margin": 55768
+    },
+    {
+      "ac_no": 29,
+      "ac_name": "Sriperumbudur",
+      "cons_fix": "SC",
+      "w_cand": "THENNARASU.K",
+      "w_votes": 147611,
+      "r_party": "INC",
+      "r_cand": "K. SELVAPERUNTHAGAI",
+      "margin": 54246
+    },
+    {
+      "ac_no": 217,
+      "ac_name": "Ottapidaram",
+      "cons_fix": "SC",
+      "w_cand": "P .MATHANRAJA",
+      "w_votes": 81625,
+      "r_party": "DMK",
+      "r_cand": "P.M.RAMAJEYAM",
+      "margin": 29083
+    },
+    {
+      "ac_no": 38,
+      "ac_name": "Arakkonam",
+      "cons_fix": "SC",
+      "w_cand": "V. GANDHIRAJ",
+      "w_votes": 73776,
+      "r_party": "VCK",
+      "r_cand": "EZHIL CAROLINE",
+      "margin": 23121
+    },
+    {
+      "ac_no": 15,
+      "ac_name": "Thiru-Vi-Ka-Nagar",
+      "cons_fix": "SC",
+      "w_cand": "M. R. PALLAVI",
+      "w_votes": 69125,
+      "r_party": "DMK",
+      "r_cand": "K. S. RAVICHANDRAN",
+      "margin": 22333
+    },
+    {
+      "ac_no": 45,
+      "ac_name": "Kilvaithinankuppam",
+      "cons_fix": "SC",
+      "w_cand": "THENRAL KUMAR. E",
+      "w_votes": 74305,
+      "r_party": "AIADMK",
+      "r_cand": "JEGAN MOORTHY. M",
+      "margin": 20255
+    },
+    {
+      "ac_no": 199,
+      "ac_name": "Periyakulam",
+      "cons_fix": "SC",
+      "w_cand": "SABARI IYNGARAN G.",
+      "w_votes": 85656,
+      "r_party": "VCK",
+      "r_cand": "SAKTHIVEL P.",
+      "margin": 19321
+    },
+    {
+      "ac_no": 112,
+      "ac_name": "Avanashi",
+      "cons_fix": "SC",
+      "w_cand": "KAMALI.S",
+      "w_votes": 84209,
+      "r_party": "BJP",
+      "r_cand": "DR. L. MURUGAN",
+      "margin": 15373
+    },
+    {
+      "ac_no": 92,
+      "ac_name": "Rasipuram",
+      "cons_fix": "SC",
+      "w_cand": "LOGESH TAMILSELVAN D",
+      "w_votes": 74808,
+      "r_party": "BJP",
+      "r_cand": "PREMKUMAR S D",
+      "margin": 14511
+    },
+    {
+      "ac_no": 147,
+      "ac_name": "Perambalur",
+      "cons_fix": "SC",
+      "w_cand": "SIVAKUMAR. K",
+      "w_votes": 90882,
+      "r_party": "DMK",
+      "r_cand": "DR. JAYALAKSHMI. S.T",
+      "margin": 14393
+    },
+    {
+      "ac_no": 178,
+      "ac_name": "Gandarvakkottai",
+      "cons_fix": "SC",
+      "w_cand": "N. SUBRAMANIAN",
+      "w_votes": 58795,
+      "r_party": "BJP",
+      "r_cand": "C. UTHAYAKUMAR",
+      "margin": 11039
+    },
+    {
+      "ac_no": 46,
+      "ac_name": "Gudiyattam",
+      "cons_fix": "SC",
+      "w_cand": "K.SINDU",
+      "w_votes": 82858,
+      "r_party": "DMDK",
+      "r_cand": "K.B.PRADAP",
+      "margin": 10097
+    },
+    {
+      "ac_no": 146,
+      "ac_name": "Thuraiyur",
+      "cons_fix": "SC",
+      "w_cand": "RAVISANKAR.M",
+      "w_votes": 66263,
+      "r_party": "AIADMK",
+      "r_cand": "E.SAROJA",
+      "margin": 9614
+    },
+    {
+      "ac_no": 203,
+      "ac_name": "Srivilliputhur",
+      "cons_fix": "SC",
+      "w_cand": "KARTHIK.A",
+      "w_votes": 65653,
+      "r_party": "CPI",
+      "r_cand": "MAHALINGAM.P",
+      "margin": 8581
+    }
+  ],
+  "S13_top_15_nota_acs": [
+    {
+      "ac_no": 108,
+      "ac_name": "UDHAGAMANDALAM",
+      "nota_pct": 1.03
+    },
+    {
+      "ac_no": 107,
+      "ac_name": "BHAVANISAGAR",
+      "nota_pct": 0.84
+    },
+    {
+      "ac_no": 56,
+      "ac_name": "THALLI",
+      "nota_pct": 0.75
+    },
+    {
+      "ac_no": 128,
+      "ac_name": "ODDANCHATRAM",
+      "nota_pct": 0.74
+    },
+    {
+      "ac_no": 26,
+      "ac_name": "VELACHERY",
+      "nota_pct": 0.72
+    },
+    {
+      "ac_no": 199,
+      "ac_name": "PERIYAKULAM",
+      "nota_pct": 0.71
+    },
+    {
+      "ac_no": 54,
+      "ac_name": "VEPPANAHALLI",
+      "nota_pct": 0.71
+    },
+    {
+      "ac_no": 104,
+      "ac_name": "BHAVANI",
+      "nota_pct": 0.68
+    },
+    {
+      "ac_no": 112,
+      "ac_name": "AVANASHI",
+      "nota_pct": 0.67
+    },
+    {
+      "ac_no": 178,
+      "ac_name": "GANDHARVAKOTTAI",
+      "nota_pct": 0.67
+    },
+    {
+      "ac_no": 24,
+      "ac_name": "THIYAGARAYANAGAR",
+      "nota_pct": 0.66
+    },
+    {
+      "ac_no": 122,
+      "ac_name": "KINATHUKADAVU",
+      "nota_pct": 0.64
+    },
+    {
+      "ac_no": 174,
+      "ac_name": "THANJAVUR",
+      "nota_pct": 0.64
+    },
+    {
+      "ac_no": 20,
+      "ac_name": "THOUSAND LIGHTS",
+      "nota_pct": 0.62
+    },
+    {
+      "ac_no": 121,
+      "ac_name": "SINGANALLUR",
+      "nota_pct": 0.61
+    }
+  ],
+  "S13_nota_summary": {
+    "median_nota_pct": 0.39,
+    "p25_nota_pct": 0.31,
+    "p75_nota_pct": 0.49
+  },
+  "S13_top_15_ind_heavy_acs": [
+    {
+      "ac_no": 86,
+      "ac_name": "Edappadi",
+      "district_name": "Salem",
+      "n_ind_candidates": 10,
+      "ind_pct_total": 20.69
+    },
+    {
+      "ac_no": 111,
+      "ac_name": "Mettuppalayam",
+      "district_name": "Coimbatore",
+      "n_ind_candidates": 13,
+      "ind_pct_total": 12.29
+    },
+    {
+      "ac_no": 218,
+      "ac_name": "Kovilpatti",
+      "district_name": "Thoothukudi",
+      "n_ind_candidates": 12,
+      "ind_pct_total": 2.61
+    },
+    {
+      "ac_no": 227,
+      "ac_name": "Nanguneri",
+      "district_name": "Tirunelveli",
+      "n_ind_candidates": 14,
+      "ind_pct_total": 2.37
+    },
+    {
+      "ac_no": 58,
+      "ac_name": "Pennagaram",
+      "district_name": "Dharmapuri",
+      "n_ind_candidates": 14,
+      "ind_pct_total": 2.3
+    },
+    {
+      "ac_no": 184,
+      "ac_name": "Karaikudi",
+      "district_name": "Sivaganga",
+      "n_ind_candidates": 16,
+      "ind_pct_total": 2.25
+    },
+    {
+      "ac_no": 88,
+      "ac_name": "Salem (West)",
+      "district_name": "Salem",
+      "n_ind_candidates": 23,
+      "ind_pct_total": 2.19
+    },
+    {
+      "ac_no": 180,
+      "ac_name": "Pudukkottai",
+      "district_name": "Pudukkottai",
+      "n_ind_candidates": 21,
+      "ind_pct_total": 2.18
+    },
+    {
+      "ac_no": 220,
+      "ac_name": "Vasudevanallur",
+      "district_name": "Tenkasi",
+      "n_ind_candidates": 9,
+      "ind_pct_total": 2.06
+    },
+    {
+      "ac_no": 137,
+      "ac_name": "Kulithalai",
+      "district_name": "Karur",
+      "n_ind_candidates": 24,
+      "ind_pct_total": 1.99
+    },
+    {
+      "ac_no": 212,
+      "ac_name": "Mudhukulathur",
+      "district_name": "Ramanathapuram",
+      "n_ind_candidates": 10,
+      "ind_pct_total": 1.98
+    },
+    {
+      "ac_no": 183,
+      "ac_name": "Aranthangi",
+      "district_name": "Pudukkottai",
+      "n_ind_candidates": 10,
+      "ind_pct_total": 1.93
+    },
+    {
+      "ac_no": 96,
+      "ac_name": "Tiruchengodu",
+      "district_name": "Namakkal",
+      "n_ind_candidates": 14,
+      "ind_pct_total": 1.78
+    },
+    {
+      "ac_no": 39,
+      "ac_name": "Sholinghur",
+      "district_name": "Ranipet",
+      "n_ind_candidates": 15,
+      "ind_pct_total": 1.77
+    },
+    {
+      "ac_no": 65,
+      "ac_name": "Kalasapakkam",
+      "district_name": "Tiruvannamalai",
+      "n_ind_candidates": 14,
+      "ind_pct_total": 1.77
+    }
+  ],
+  "S14_flip_matrix": [
+    {
+      "winner_party_21": "DMK",
+      "winner_party_26": "TVK",
+      "n_acs": 65
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "winner_party_26": "TVK",
+      "n_acs": 26
+    },
+    {
+      "winner_party_21": "DMK",
+      "winner_party_26": "AIADMK",
+      "n_acs": 22
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "winner_party_26": "DMK",
+      "n_acs": 15
+    },
+    {
+      "winner_party_21": "INC",
+      "winner_party_26": "TVK",
+      "n_acs": 11
+    },
+    {
+      "winner_party_21": "DMK",
+      "winner_party_26": "PMK",
+      "n_acs": 3
+    },
+    {
+      "winner_party_21": "BJP",
+      "winner_party_26": "DMK",
+      "n_acs": 2
+    },
+    {
+      "winner_party_21": "BJP",
+      "winner_party_26": "TVK",
+      "n_acs": 2
+    },
+    {
+      "winner_party_21": "PMK",
+      "winner_party_26": "TVK",
+      "n_acs": 2
+    },
+    {
+      "winner_party_21": "PMK",
+      "winner_party_26": "AIADMK",
+      "n_acs": 2
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "winner_party_26": "VCK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "winner_party_26": "INC",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "INC",
+      "winner_party_26": "BJP",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "INC",
+      "winner_party_26": "DMDK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "DMK",
+      "winner_party_26": "AMMK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "CPI(M)",
+      "winner_party_26": "TVK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "VCK",
+      "winner_party_26": "DMK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "DMK",
+      "winner_party_26": "Communist Party of India (Marxist)",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "VCK",
+      "winner_party_26": "TVK",
+      "n_acs": 1
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "winner_party_26": "IUML",
+      "n_acs": 1
+    }
+  ],
+  "S14_stayed_with_party": [
+    {
+      "winner_party_21": "DMK",
+      "n_held": 40
+    },
+    {
+      "winner_party_21": "AIADMK",
+      "n_held": 22
+    },
+    {
+      "winner_party_21": "INC",
+      "n_held": 4
+    },
+    {
+      "winner_party_21": "CPI",
+      "n_held": 2
+    },
+    {
+      "winner_party_21": "PMK",
+      "n_held": 1
+    },
+    {
+      "winner_party_21": "VCK",
+      "n_held": 1
+    }
+  ],
+  "S14_top_10_dmk_to_tvk_by_margin": [
+    {
+      "ac_no": 27,
+      "winner_pct_21": 44.18,
+      "winner_party_21": "DMK",
+      "margin": 96780
+    },
+    {
+      "ac_no": 9,
+      "winner_pct_21": 50.04,
+      "winner_party_21": "DMK",
+      "margin": 94985
+    },
+    {
+      "ac_no": 6,
+      "winner_pct_21": 49.94,
+      "winner_party_21": "DMK",
+      "margin": 76311
+    },
+    {
+      "ac_no": 5,
+      "winner_pct_21": 56.72,
+      "winner_party_21": "DMK",
+      "margin": 72740
+    },
+    {
+      "ac_no": 7,
+      "winner_pct_21": 44.29,
+      "winner_party_21": "DMK",
+      "margin": 61509
+    },
+    {
+      "ac_no": 8,
+      "winner_pct_21": 47.67,
+      "winner_party_21": "DMK",
+      "margin": 58781
+    },
+    {
+      "ac_no": 30,
+      "winner_pct_21": 47.49,
+      "winner_party_21": "DMK",
+      "margin": 54693
+    },
+    {
+      "ac_no": 12,
+      "winner_pct_21": 52.53,
+      "winner_party_21": "DMK",
+      "margin": 53715
+    },
+    {
+      "ac_no": 10,
+      "winner_pct_21": 44.09,
+      "winner_party_21": "DMK",
+      "margin": 53564
+    },
+    {
+      "ac_no": 11,
+      "winner_pct_21": 51.2,
+      "winner_party_21": "DMK",
+      "margin": 49668
+    }
+  ],
+  "S14_n_aiadmk_to_tvk": 26,
+  "S14_n_dmk_to_tvk": 65,
+  "S15_districts_with_most_variable_top3_share": [
+    {
+      "district_name": "Chennai",
+      "std_pct": 12.81,
+      "n_rows": 47
+    },
+    {
+      "district_name": "Thiruvallur",
+      "std_pct": 12.54,
+      "n_rows": 24
+    },
+    {
+      "district_name": "Theni",
+      "std_pct": 9.58,
+      "n_rows": 10
+    },
+    {
+      "district_name": "Madurai",
+      "std_pct": 9.11,
+      "n_rows": 27
+    },
+    {
+      "district_name": "Tiruchirappalli",
+      "std_pct": 9.0,
+      "n_rows": 25
+    },
+    {
+      "district_name": "Tirunelveli",
+      "std_pct": 8.78,
+      "n_rows": 11
+    },
+    {
+      "district_name": "Chengalpattu",
+      "std_pct": 8.71,
+      "n_rows": 14
+    },
+    {
+      "district_name": "Ranipet",
+      "std_pct": 8.52,
+      "n_rows": 8
+    },
+    {
+      "district_name": "Thiruvarur",
+      "std_pct": 8.39,
+      "n_rows": 9
+    },
+    {
+      "district_name": "Salem",
+      "std_pct": 8.27,
+      "n_rows": 27
+    }
+  ],
+  "S15_biggest_w_r_gap_acs": [
+    {
+      "ac_no": 86,
+      "ac_name": "Edappadi",
+      "district_name": "Salem",
+      "w_party": "AIADMK",
+      "w_cand": "EDAPPADI PALANISWAMI. K",
+      "w_votes": 148933,
+      "r_party": "IND",
+      "r_votes": 50823,
+      "votes_spread": 98110
+    },
+    {
+      "ac_no": 27,
+      "ac_name": "Shozhinganallur",
+      "district_name": "Chennai",
+      "w_party": "TVK",
+      "w_cand": "ECR P SARAVANAN",
+      "w_votes": 220382,
+      "r_party": "DMK",
+      "r_votes": 123602,
+      "votes_spread": 96780
+    },
+    {
+      "ac_no": 9,
+      "ac_name": "Madavaram",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "M.L.VIJAYPRABHU",
+      "w_votes": 190462,
+      "r_party": "DMK",
+      "r_votes": 95477,
+      "votes_spread": 94985
+    },
+    {
+      "ac_no": 6,
+      "ac_name": "Avadi",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "R.RAMESH KUMAR",
+      "w_votes": 180384,
+      "r_party": "DMK",
+      "r_votes": 104073,
+      "votes_spread": 76311
+    },
+    {
+      "ac_no": 88,
+      "ac_name": "Salem (West)",
+      "district_name": "Salem",
+      "w_party": "TVK",
+      "w_cand": "LAKSHMANAN.S",
+      "w_votes": 120407,
+      "r_party": "PMK",
+      "r_votes": 45540,
+      "votes_spread": 74867
+    },
+    {
+      "ac_no": 5,
+      "ac_name": "Poonamallee",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "PRAKASAM.R",
+      "w_votes": 161309,
+      "r_party": "DMK",
+      "r_votes": 88569,
+      "votes_spread": 72740
+    },
+    {
+      "ac_no": 113,
+      "ac_name": "Tiruppur (North)",
+      "district_name": "Tiruppur",
+      "w_party": "TVK",
+      "w_cand": "V.SATHYABAMA",
+      "w_votes": 131401,
+      "r_party": "AIADMK",
+      "r_votes": 61409,
+      "votes_spread": 69992
+    },
+    {
+      "ac_no": 179,
+      "ac_name": "Viralimalai",
+      "district_name": "Pudukkottai",
+      "w_party": "AIADMK",
+      "w_cand": "VIJAYABASKAR. C",
+      "w_votes": 105773,
+      "r_party": "TVK",
+      "r_votes": 43700,
+      "votes_spread": 62073
+    },
+    {
+      "ac_no": 7,
+      "ac_name": "Maduravoyal",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "RHEVANTH CHARAN",
+      "w_votes": 141725,
+      "r_party": "DMK",
+      "r_votes": 80216,
+      "votes_spread": 61509
+    },
+    {
+      "ac_no": 8,
+      "ac_name": "Ambattur",
+      "district_name": "Thiruvallur",
+      "w_party": "TVK",
+      "w_cand": "BALAMURUGAN.G",
+      "w_votes": 133339,
+      "r_party": "DMK",
+      "r_votes": 74558,
+      "votes_spread": 58781
+    }
+  ]
+}
