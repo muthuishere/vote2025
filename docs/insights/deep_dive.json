@@ -1,0 +1,977 @@
+{
+  "generated_at": "2026-05-20T02:29:23.987852Z",
+  "vote_to_seat_conversion": [
+    {
+      "party": "TVK",
+      "n_contested": 233,
+      "n_won": 108,
+      "win_rate_pct": 46.4,
+      "median_pct_when_won": 40.52,
+      "median_pct_when_lost": 29.8,
+      "min_pct_when_won": 29.34,
+      "max_pct_when_lost": 42.5
+    },
+    {
+      "party": "DMK",
+      "n_contested": 176,
+      "n_won": 59,
+      "win_rate_pct": 33.5,
+      "median_pct_when_won": 36.21,
+      "median_pct_when_lost": 30.03,
+      "min_pct_when_won": 29.39,
+      "max_pct_when_lost": 40.32
+    },
+    {
+      "party": "AIADMK",
+      "n_contested": 172,
+      "n_won": 47,
+      "win_rate_pct": 27.3,
+      "median_pct_when_won": 36.28,
+      "median_pct_when_lost": 26.98,
+      "min_pct_when_won": 31.38,
+      "max_pct_when_lost": 35.79
+    },
+    {
+      "party": "BJP",
+      "n_contested": 33,
+      "n_won": 1,
+      "win_rate_pct": 3.0,
+      "median_pct_when_won": 32.61,
+      "median_pct_when_lost": 21.78,
+      "min_pct_when_won": 32.61,
+      "max_pct_when_lost": 35.48
+    },
+    {
+      "party": "INC",
+      "n_contested": 28,
+      "n_won": 5,
+      "win_rate_pct": 17.9,
+      "median_pct_when_won": 36.09,
+      "median_pct_when_lost": 26.69,
+      "min_pct_when_won": 31.5,
+      "max_pct_when_lost": 34.58
+    },
+    {
+      "party": "PMK",
+      "n_contested": 18,
+      "n_won": 4,
+      "win_rate_pct": 22.2,
+      "median_pct_when_won": 37.52,
+      "median_pct_when_lost": 26.63,
+      "min_pct_when_won": 33.33,
+      "max_pct_when_lost": 34.14
+    },
+    {
+      "party": "NTK",
+      "n_contested": 234,
+      "n_won": 0,
+      "win_rate_pct": 0.0,
+      "median_pct_when_won": null,
+      "median_pct_when_lost": 3.49,
+      "min_pct_when_won": null,
+      "max_pct_when_lost": 13.43
+    },
+    {
+      "party": "VCK",
+      "n_contested": 8,
+      "n_won": 2,
+      "win_rate_pct": 25.0,
+      "median_pct_when_won": 38.95,
+      "median_pct_when_lost": 30.99,
+      "min_pct_when_won": 32.56,
+      "max_pct_when_lost": 32.14
+    },
+    {
+      "party": "CPI",
+      "n_contested": 5,
+      "n_won": 2,
+      "win_rate_pct": 40.0,
+      "median_pct_when_won": 38.4,
+      "median_pct_when_lost": 29.41,
+      "min_pct_when_won": 38.02,
+      "max_pct_when_lost": 29.5
+    },
+    {
+      "party": "IUML",
+      "n_contested": 2,
+      "n_won": 2,
+      "win_rate_pct": 100.0,
+      "median_pct_when_won": 33.89,
+      "median_pct_when_lost": null,
+      "min_pct_when_won": 33.35,
+      "max_pct_when_lost": null
+    }
+  ],
+  "margin_distribution": [
+    {
+      "bucket": "under 500",
+      "n_acs": 6
+    },
+    {
+      "bucket": "500-1k",
+      "n_acs": 9
+    },
+    {
+      "bucket": "1k-2k",
+      "n_acs": 12
+    },
+    {
+      "bucket": "2k-5k",
+      "n_acs": 34
+    },
+    {
+      "bucket": "5k-10k",
+      "n_acs": 43
+    },
+    {
+      "bucket": "10k-25k",
+      "n_acs": 83
+    },
+    {
+      "bucket": "25k-50k",
+      "n_acs": 32
+    },
+    {
+      "bucket": "50k+",
+      "n_acs": 15
+    }
+  ],
+  "closest_15_races_2026": [
+    {
+      "ac_no": 185,
+      "winner_party": "TVK",
+      "winner": "SEENIVASA SETHUPATHY. R",
+      "winner_votes": 83375,
+      "runnerup_party": "DMK",
+      "runnerup": "PERIAKARUPPAN. KR",
+      "runnerup_votes": 83374,
+      "margin": 1
+    },
+    {
+      "ac_no": 54,
+      "winner_party": "DMK",
+      "winner": "SRINIVASAN.P.S",
+      "winner_votes": 74691,
+      "runnerup_party": "AIADMK",
+      "runnerup": "MUNUSAMY.K.P",
+      "runnerup_votes": 74553,
+      "margin": 138
+    },
+    {
+      "ac_no": 229,
+      "winner_party": "AIADMK",
+      "winner": "THALAVAI SUNDARAM. N",
+      "winner_votes": 75045,
+      "runnerup_party": "DMK",
+      "runnerup": "MAHESH.R",
+      "runnerup_votes": 74831,
+      "margin": 214
+    },
+    {
+      "ac_no": 66,
+      "winner_party": "TVK",
+      "winner": "ABISHEK. R",
+      "winner_votes": 67961,
+      "runnerup_party": "DMDK",
+      "runnerup": "SARAVANAN. P",
+      "runnerup_votes": 67734,
+      "margin": 227
+    },
+    {
+      "ac_no": 76,
+      "winner_party": "AIADMK",
+      "winner": "PALANISAMY S",
+      "winner_votes": 73033,
+      "runnerup_party": "TVK",
+      "runnerup": "VIJAY R BARANIBALAAJI",
+      "runnerup_votes": 72748,
+      "margin": 285
+    },
+    {
+      "ac_no": 95,
+      "winner_party": "AIADMK",
+      "winner": "SEKAR S",
+      "winner_votes": 61349,
+      "runnerup_party": "DMK",
+      "runnerup": "MOORTHIY K S",
+      "runnerup_votes": 61041,
+      "margin": 308
+    },
+    {
+      "ac_no": 137,
+      "winner_party": "DMK",
+      "winner": "SURIYANUR. A. CHANDRAN",
+      "winner_votes": 68138,
+      "runnerup_party": "TVK",
+      "runnerup": "G.BALASUBRAMANI",
+      "runnerup_votes": 67559,
+      "margin": 579
+    },
+    {
+      "ac_no": 171,
+      "winner_party": "TVK",
+      "winner": "VINOTH",
+      "winner_votes": 78650,
+      "runnerup_party": "DMK",
+      "runnerup": "ANBALAGAN G",
+      "runnerup_votes": 77971,
+      "margin": 679
+    },
+    {
+      "ac_no": 127,
+      "winner_party": "AIADMK",
+      "winner": "RAVIMANOHARAN. K",
+      "winner_votes": 66986,
+      "runnerup_party": "TVK",
+      "runnerup": "DR. PRAVEEN KUMAR. M",
+      "runnerup_votes": 66293,
+      "margin": 693
+    },
+    {
+      "ac_no": 72,
+      "winner_party": "VCK",
+      "winner": "VANNI ARASU",
+      "winner_votes": 63833,
+      "runnerup_party": "AIADMK",
+      "runnerup": "ARJUNAN. P",
+      "runnerup_votes": 63099,
+      "margin": 734
+    },
+    {
+      "ac_no": 201,
+      "winner_party": "TVK",
+      "winner": "JEGANATHMISHRA PLA",
+      "winner_votes": 85394,
+      "runnerup_party": "DMK",
+      "runnerup": "ERAMAKRISHNAN N",
+      "runnerup_votes": 84643,
+      "margin": 751
+    },
+    {
+      "ac_no": 80,
+      "winner_party": "TVK",
+      "winner": "ARUL VIGNESH C",
+      "winner_votes": 81132,
+      "runnerup_party": "AIADMK",
+      "runnerup": "RAJEEVGANDHI S",
+      "runnerup_votes": 80334,
+      "margin": 798
+    },
+    {
+      "ac_no": 218,
+      "winner_party": "DMK",
+      "winner": "KARUNANITHI.K",
+      "winner_votes": 61643,
+      "runnerup_party": "TVK",
+      "runnerup": "BALASUBRAMANIAN.S",
+      "runnerup_votes": 60800,
+      "margin": 843
+    },
+    {
+      "ac_no": 75,
+      "winner_party": "PMK",
+      "winner": "SIVAKUMAR C",
+      "winner_votes": 69727,
+      "runnerup_party": "TVK",
+      "runnerup": "VIJAI VADIVEL A",
+      "runnerup_votes": 68817,
+      "margin": 910
+    },
+    {
+      "ac_no": 108,
+      "winner_party": "BJP",
+      "winner": "BHOJARAJAN.M",
+      "winner_votes": 48488,
+      "runnerup_party": "TVK",
+      "runnerup": "IBRAHIM.R",
+      "runnerup_votes": 47512,
+      "margin": 976
+    }
+  ],
+  "margin_by_winning_party": [
+    {
+      "p1": "TVK",
+      "median_margin": 15969.0,
+      "min_margin": 1,
+      "max_margin": 96780,
+      "n_won": 108
+    },
+    {
+      "p1": "DMK",
+      "median_margin": 7589.0,
+      "min_margin": 138,
+      "max_margin": 43249,
+      "n_won": 59
+    },
+    {
+      "p1": "AIADMK",
+      "median_margin": 10245.0,
+      "min_margin": 214,
+      "max_margin": 98110,
+      "n_won": 47
+    },
+    {
+      "p1": "INC",
+      "median_margin": 2833.0,
+      "min_margin": 1311,
+      "max_margin": 20970,
+      "n_won": 5
+    },
+    {
+      "p1": "PMK",
+      "median_margin": 15568.0,
+      "min_margin": 910,
+      "max_margin": 20896,
+      "n_won": 4
+    },
+    {
+      "p1": "Communist Party of India (Marxist)",
+      "median_margin": 8924.0,
+      "min_margin": 2278,
+      "max_margin": 15569,
+      "n_won": 2
+    },
+    {
+      "p1": "CPI",
+      "median_margin": 9081.0,
+      "min_margin": 5240,
+      "max_margin": 12922,
+      "n_won": 2
+    },
+    {
+      "p1": "IUML",
+      "median_margin": 2024.0,
+      "min_margin": 1065,
+      "max_margin": 2982,
+      "n_won": 2
+    },
+    {
+      "p1": "VCK",
+      "median_margin": 16898.0,
+      "min_margin": 734,
+      "max_margin": 33063,
+      "n_won": 2
+    },
+    {
+      "p1": "AMMK",
+      "median_margin": 1566.0,
+      "min_margin": 1566,
+      "max_margin": 1566,
+      "n_won": 1
+    },
+    {
+      "p1": "DMDK",
+      "median_margin": 2387.0,
+      "min_margin": 2387,
+      "max_margin": 2387,
+      "n_won": 1
+    },
+    {
+      "p1": "BJP",
+      "median_margin": 976.0,
+      "min_margin": 976,
+      "max_margin": 976,
+      "n_won": 1
+    }
+  ],
+  "tvk_performance_distribution": {
+    "n_contested": 233,
+    "n_won": 108,
+    "win_rate_pct": 46.4,
+    "median_pct_winning_seats": 40.52,
+    "median_pct_losing_seats": 29.8,
+    "min_pct_winning": 29.34
+  },
+  "tvk_worst_15_acs": [
+    {
+      "ac_no": 153,
+      "ac_name": "NEYVELI",
+      "candidate": "ANAND.K",
+      "pct_votes": 20.32,
+      "total_votes": 34291,
+      "winner_party": "AIADMK",
+      "winner": "RAJENDRAN.R"
+    },
+    {
+      "ac_no": 179,
+      "ac_name": "VIRALIMALAI",
+      "candidate": "MURUGESAN. P",
+      "pct_votes": 21.43,
+      "total_votes": 43700,
+      "winner_party": "AIADMK",
+      "winner": "VIJAYABASKAR. C"
+    },
+    {
+      "ac_no": 56,
+      "ac_name": "THALLI",
+      "candidate": "SURESH. G",
+      "pct_votes": 21.98,
+      "total_votes": 45245,
+      "winner_party": "CPI",
+      "winner": "RAMACHANDRAN. T"
+    },
+    {
+      "ac_no": 221,
+      "ac_name": "KADAYANALLUR",
+      "candidate": "ABDUL JALEEL. R. K",
+      "pct_votes": 22.19,
+      "total_votes": 49254,
+      "winner_party": "DMK",
+      "winner": "RAJENDRAN. T. M"
+    },
+    {
+      "ac_no": 212,
+      "ac_name": "MUDHUKULATHUR",
+      "candidate": "MALARVIZHI. B",
+      "pct_votes": 22.22,
+      "total_votes": 51405,
+      "winner_party": "DMK",
+      "winner": "R.S.RAJAKANNAPPAN"
+    },
+    {
+      "ac_no": 167,
+      "ac_name": "MANNARGUDI",
+      "candidate": "RAJARAJAN.U",
+      "pct_votes": 22.81,
+      "total_votes": 44266,
+      "winner_party": "AMMK",
+      "winner": "KAMARAJ. S"
+    },
+    {
+      "ac_no": 159,
+      "ac_name": "KATTUMANNARKOIL",
+      "candidate": "S. SEENUVASAN",
+      "pct_votes": 22.97,
+      "total_votes": 43156,
+      "winner_party": "VCK",
+      "winner": "L.E. JOTHIMANI"
+    },
+    {
+      "ac_no": 109,
+      "ac_name": "GUDALUR",
+      "candidate": "DEEPAK SAI KISHORE.A",
+      "pct_votes": 23.12,
+      "total_votes": 34962,
+      "winner_party": "DMK",
+      "winner": "DHRAVIDAMANI.M"
+    },
+    {
+      "ac_no": 101,
+      "ac_name": "DHARAPURAM",
+      "candidate": "GOWRI CHITRA",
+      "pct_votes": 23.23,
+      "total_votes": 46438,
+      "winner_party": "AIADMK",
+      "winner": "SATHYABAMA.P"
+    },
+    {
+      "ac_no": 169,
+      "ac_name": "NANNILAM",
+      "candidate": "PRABHAKARAN. S",
+      "pct_votes": 23.56,
+      "total_votes": 54530,
+      "winner_party": "AIADMK",
+      "winner": "KAMARAJ. R"
+    },
+    {
+      "ac_no": 165,
+      "ac_name": "VEDARANYAM",
+      "candidate": "KINGSLY GERALD. A",
+      "pct_votes": 23.64,
+      "total_votes": 38347,
+      "winner_party": "AIADMK",
+      "winner": "MANIAN. O.S"
+    },
+    {
+      "ac_no": 222,
+      "ac_name": "TENKASI",
+      "candidate": "A. RAJAPRAKASH",
+      "pct_votes": 23.64,
+      "total_votes": 55543,
+      "winner_party": "DMK",
+      "winner": "DR.KALAI KATHIRAVAN"
+    },
+    {
+      "ac_no": 157,
+      "ac_name": "BHUVANAGIRI",
+      "candidate": "MAHALINGAM . T",
+      "pct_votes": 24.07,
+      "total_votes": 49904,
+      "winner_party": "AIADMK",
+      "winner": "ARUNMOZHITHEVAN . A"
+    },
+    {
+      "ac_no": 65,
+      "ac_name": "KALASAPAKKAM",
+      "candidate": "ELUMALAI. P",
+      "pct_votes": 24.13,
+      "total_votes": 51666,
+      "winner_party": "AIADMK",
+      "winner": "AGRI KRISHNAMURTHY. S S"
+    },
+    {
+      "ac_no": 220,
+      "ac_name": "VASUDEVANALLUR",
+      "candidate": "R. AMUTHARANI",
+      "pct_votes": 24.16,
+      "total_votes": 45862,
+      "winner_party": "DMK",
+      "winner": "E. RAJA"
+    }
+  ],
+  "postal_vs_evm_swing": [
+    {
+      "party_norm": "TVK",
+      "evm_total": 17098570,
+      "postal_total": 127639,
+      "pct_of_evm": 35.04,
+      "pct_of_postal": 24.46,
+      "postal_minus_evm": -10.58
+    },
+    {
+      "party_norm": "DMK",
+      "evm_total": 11775555,
+      "postal_total": 153589,
+      "pct_of_evm": 24.13,
+      "pct_of_postal": 29.43,
+      "postal_minus_evm": 5.3
+    },
+    {
+      "party_norm": "AIADMK",
+      "evm_total": 10345967,
+      "postal_total": 116179,
+      "pct_of_evm": 21.2,
+      "pct_of_postal": 22.26,
+      "postal_minus_evm": 1.06
+    },
+    {
+      "party_norm": "NTK",
+      "evm_total": 1944478,
+      "postal_total": 28059,
+      "pct_of_evm": 3.98,
+      "pct_of_postal": 5.38,
+      "postal_minus_evm": 1.4
+    },
+    {
+      "party_norm": "INC",
+      "evm_total": 1638175,
+      "postal_total": 23137,
+      "pct_of_evm": 3.36,
+      "pct_of_postal": 4.43,
+      "postal_minus_evm": 1.07
+    },
+    {
+      "party_norm": "BJP",
+      "evm_total": 1447919,
+      "postal_total": 19105,
+      "pct_of_evm": 2.97,
+      "pct_of_postal": 3.66,
+      "postal_minus_evm": 0.69
+    },
+    {
+      "party_norm": "PMK",
+      "evm_total": 1057488,
+      "postal_total": 13257,
+      "pct_of_evm": 2.17,
+      "pct_of_postal": 2.54,
+      "postal_minus_evm": 0.37
+    },
+    {
+      "party_norm": "DMDK",
+      "evm_total": 582014,
+      "postal_total": 7486,
+      "pct_of_evm": 1.19,
+      "pct_of_postal": 1.43,
+      "postal_minus_evm": 0.24
+    },
+    {
+      "party_norm": "VCK",
+      "evm_total": 534171,
+      "postal_total": 5885,
+      "pct_of_evm": 1.09,
+      "pct_of_postal": 1.13,
+      "postal_minus_evm": 0.04
+    },
+    {
+      "party_norm": "Independent",
+      "evm_total": 520225,
+      "postal_total": 4519,
+      "pct_of_evm": 1.07,
+      "pct_of_postal": 0.87,
+      "postal_minus_evm": -0.2
+    },
+    {
+      "party_norm": "AMMK",
+      "evm_total": 421046,
+      "postal_total": 4299,
+      "pct_of_evm": 0.86,
+      "pct_of_postal": 0.82,
+      "postal_minus_evm": -0.04
+    },
+    {
+      "party_norm": "CPI",
+      "evm_total": 322573,
+      "postal_total": 3915,
+      "pct_of_evm": 0.66,
+      "pct_of_postal": 0.75,
+      "postal_minus_evm": 0.09
+    }
+  ],
+  "statewide_postal_vs_evm": {
+    "total_evm_votes": 48802218,
+    "total_postal_votes": 521903,
+    "postal_share_of_all": 1.06
+  },
+  "third_front_to_tvk": {
+    "n_acs": 207,
+    "median_third_front_2021_pct": 4.51,
+    "median_tvk_2026_pct": 34.12,
+    "pearson_r_third_front_2021_vs_tvk_2026": 0.208
+  },
+  "round_lead_changes_distribution": [
+    {
+      "lead_changes": 0,
+      "n_acs": 121
+    },
+    {
+      "lead_changes": 1,
+      "n_acs": 53
+    },
+    {
+      "lead_changes": 2,
+      "n_acs": 26
+    },
+    {
+      "lead_changes": 3,
+      "n_acs": 16
+    },
+    {
+      "lead_changes": 4,
+      "n_acs": 9
+    },
+    {
+      "lead_changes": 5,
+      "n_acs": 5
+    },
+    {
+      "lead_changes": 6,
+      "n_acs": 3
+    },
+    {
+      "lead_changes": 7,
+      "n_acs": 1
+    }
+  ],
+  "most_volatile_acs_by_lead_changes": [
+    {
+      "ac_no": 56,
+      "lead_changes": 7
+    },
+    {
+      "ac_no": 75,
+      "lead_changes": 6
+    },
+    {
+      "ac_no": 190,
+      "lead_changes": 6
+    },
+    {
+      "ac_no": 210,
+      "lead_changes": 6
+    },
+    {
+      "ac_no": 35,
+      "lead_changes": 5
+    },
+    {
+      "ac_no": 72,
+      "lead_changes": 5
+    },
+    {
+      "ac_no": 76,
+      "lead_changes": 5
+    },
+    {
+      "ac_no": 134,
+      "lead_changes": 5
+    },
+    {
+      "ac_no": 223,
+      "lead_changes": 5
+    },
+    {
+      "ac_no": 85,
+      "lead_changes": 4
+    }
+  ],
+  "nota_summary": {
+    "median_nota_pct": 0.39,
+    "max_nota_pct": 1.03,
+    "top_5_nota_acs": [
+      {
+        "ac_no": 108,
+        "nota_pct": 1.03
+      },
+      {
+        "ac_no": 107,
+        "nota_pct": 0.84
+      },
+      {
+        "ac_no": 56,
+        "nota_pct": 0.75
+      },
+      {
+        "ac_no": 128,
+        "nota_pct": 0.74
+      },
+      {
+        "ac_no": 26,
+        "nota_pct": 0.72
+      }
+    ]
+  },
+  "ind_summary": {
+    "median_ind_pct_total": 0.83,
+    "max_ind_pct_total": 20.69,
+    "top_5_ind_acs": [
+      {
+        "ac_no": 86,
+        "ind_pct_total": 20.69
+      },
+      {
+        "ac_no": 111,
+        "ind_pct_total": 12.29
+      },
+      {
+        "ac_no": 218,
+        "ind_pct_total": 2.61
+      },
+      {
+        "ac_no": 227,
+        "ind_pct_total": 2.37
+      },
+      {
+        "ac_no": 58,
+        "ind_pct_total": 2.3
+      }
+    ]
+  },
+  "dmk_held_vs_lost": {
+    "n_held": 49,
+    "n_lost": 114,
+    "median_2021_pct_in_held_seats": 49.78,
+    "median_2021_pct_in_lost_seats": 46.12,
+    "median_2026_pct_in_held_seats": 36.49,
+    "median_2026_pct_in_lost_seats": 30.05,
+    "median_swing_in_held_seats": -12.6,
+    "median_swing_in_lost_seats": -15.88
+  },
+  "kolathur_round_by_round": {
+    "n_rounds": 22,
+    "final_babu": 82614,
+    "final_stalin": 73220,
+    "final_margin": 9394,
+    "first_round_where_babu_led": 1,
+    "max_stalin_lead_round": 1,
+    "max_stalin_lead": -886,
+    "round_by_round": [
+      {
+        "round_no": 1,
+        "babu": 4130,
+        "stalin": 3244,
+        "babu_lead_over_stalin": 886
+      },
+      {
+        "round_no": 2,
+        "babu": 8393,
+        "stalin": 7159,
+        "babu_lead_over_stalin": 1234
+      },
+      {
+        "round_no": 3,
+        "babu": 12916,
+        "stalin": 10639,
+        "babu_lead_over_stalin": 2277
+      },
+      {
+        "round_no": 4,
+        "babu": 16692,
+        "stalin": 14141,
+        "babu_lead_over_stalin": 2551
+      },
+      {
+        "round_no": 5,
+        "babu": 20504,
+        "stalin": 17975,
+        "babu_lead_over_stalin": 2529
+      },
+      {
+        "round_no": 6,
+        "babu": 24993,
+        "stalin": 20982,
+        "babu_lead_over_stalin": 4011
+      },
+      {
+        "round_no": 7,
+        "babu": 29425,
+        "stalin": 23971,
+        "babu_lead_over_stalin": 5454
+      },
+      {
+        "round_no": 8,
+        "babu": 33609,
+        "stalin": 27105,
+        "babu_lead_over_stalin": 6504
+      },
+      {
+        "round_no": 9,
+        "babu": 37537,
+        "stalin": 30176,
+        "babu_lead_over_stalin": 7361
+      },
+      {
+        "round_no": 10,
+        "babu": 42047,
+        "stalin": 33641,
+        "babu_lead_over_stalin": 8406
+      },
+      {
+        "round_no": 11,
+        "babu": 45073,
+        "stalin": 37054,
+        "babu_lead_over_stalin": 8019
+      },
+      {
+        "round_no": 12,
+        "babu": 49099,
+        "stalin": 41051,
+        "babu_lead_over_stalin": 8048
+      },
+      {
+        "round_no": 13,
+        "babu": 52996,
+        "stalin": 44541,
+        "babu_lead_over_stalin": 8455
+      },
+      {
+        "round_no": 14,
+        "babu": 56966,
+        "stalin": 49228,
+        "babu_lead_over_stalin": 7738
+      },
+      {
+        "round_no": 15,
+        "babu": 60637,
+        "stalin": 53563,
+        "babu_lead_over_stalin": 7074
+      },
+      {
+        "round_no": 16,
+        "babu": 64810,
+        "stalin": 57219,
+        "babu_lead_over_stalin": 7591
+      },
+      {
+        "round_no": 17,
+        "babu": 68515,
+        "stalin": 60737,
+        "babu_lead_over_stalin": 7778
+      },
+      {
+        "round_no": 18,
+        "babu": 72594,
+        "stalin": 64008,
+        "babu_lead_over_stalin": 8586
+      },
+      {
+        "round_no": 19,
+        "babu": 76509,
+        "stalin": 67579,
+        "babu_lead_over_stalin": 8930
+      },
+      {
+        "round_no": 20,
+        "babu": 80548,
+        "stalin": 71385,
+        "babu_lead_over_stalin": 9163
+      },
+      {
+        "round_no": 21,
+        "babu": 82205,
+        "stalin": 73037,
+        "babu_lead_over_stalin": 9168
+      },
+      {
+        "round_no": 22,
+        "babu": 82614,
+        "stalin": 73220,
+        "babu_lead_over_stalin": 9394
+      }
+    ]
+  },
+  "vote_share_compactness_2026": [
+    {
+      "party": "TVK",
+      "n_acs": 233,
+      "median_pct": 33.73,
+      "stddev_pct": 7.54,
+      "p10_pct": 25.66,
+      "p90_pct": 45.02,
+      "spread_p10_to_p90": 19.36
+    },
+    {
+      "party": "DMK",
+      "n_acs": 176,
+      "median_pct": 31.8,
+      "stddev_pct": 5.06,
+      "p10_pct": 26.91,
+      "p90_pct": 38.62,
+      "spread_p10_to_p90": 11.71
+    },
+    {
+      "party": "AIADMK",
+      "n_acs": 172,
+      "median_pct": 28.84,
+      "stddev_pct": 8.31,
+      "p10_pct": 16.38,
+      "p90_pct": 37.34,
+      "spread_p10_to_p90": 20.96
+    },
+    {
+      "party": "BJP",
+      "n_acs": 33,
+      "median_pct": 21.98,
+      "stddev_pct": 6.12,
+      "p10_pct": 14.5,
+      "p90_pct": 29.75,
+      "spread_p10_to_p90": 15.25
+    },
+    {
+      "party": "PMK",
+      "n_acs": 18,
+      "median_pct": 28.16,
+      "stddev_pct": 8.98,
+      "p10_pct": 19.43,
+      "p90_pct": 36.1,
+      "spread_p10_to_p90": 16.67
+    },
+    {
+      "party": "INC",
+      "n_acs": 28,
+      "median_pct": 28.19,
+      "stddev_pct": 4.57,
+      "p10_pct": 24.1,
+      "p90_pct": 34.58,
+      "spread_p10_to_p90": 10.48
+    },
+    {
+      "party": "NTK",
+      "n_acs": 234,
+      "median_pct": 3.49,
+      "stddev_pct": 1.72,
+      "p10_pct": 2.44,
+      "p90_pct": 6.41,
+      "spread_p10_to_p90": 3.97
+    }
+  ]
+}

@@ -1,19 +1,30 @@
 # Path A — TN 2026 Assembly Election AC-Level Analyser
 
-_Generated 2026-05-19T20:34:00.635113Z_
+_Generated 2026-05-20T02:23:51.488005Z_
 
 **Scope:** 234 ACs with 2021↔2026 join, 203 with religion mix attached.
 
-## Median swing 2021 → 2026 (% points)
+## Median 2026 vote share per party (level, not swing)
 
-| Party | Median swing | Mean swing | # ACs |
+| Party | Median 2026 % | Mean 2026 % | # ACs contested |
 |---|---|---|---|
-| DMK | -15.32 | -15.21 | 201 |
-| AIADMK | -13.58 | -13.12 | 212 |
+| DMK | 31.8 | 32.49 | 176 |
+| AIADMK | 28.84 | 28.5 | 172 |
 | TVK | 33.73 | 34.88 | 233 |
-| BJP | 13.48 | 1.25 | 45 |
-| INC | -13.19 | -6.78 | 35 |
-| PMK | -14.78 | -12.22 | 31 |
+| BJP | 21.98 | 22.59 | 33 |
+| INC | 28.19 | 28.6 | 28 |
+| PMK | 28.16 | 27.05 | 18 |
+| NTK | 3.49 | 4.0 | 234 |
+
+## True swing — only ACs where party contested both 2021 AND 2026
+
+| Party | Median swing | Mean swing | # ACs both years |
+|---|---|---|---|
+| DMK | -14.97 | -14.77 | 163 |
+| AIADMK | -12.63 | -12.68 | 151 |
+| BJP | -8.82 | -8.56 | 8 |
+| INC | -14.02 | -13.81 | 18 |
+| PMK | -10.21 | -11.27 | 10 |
 | NTK | -2.4 | -2.57 | 234 |
 
 ## Religion % vs party swing — booth-AC Pearson r
@@ -54,17 +65,25 @@ _Generated 2026-05-19T20:34:00.635113Z_
 | PMK | 0.094 |
 | NTK | -0.03 |
 
-## Reservation status vs swing
+## Reservation — 2026 vote share level (NOT swing)
 
-| Party | median swing (Reserved SC/ST) | median swing (General) | n_reserved | n_general |
+| Party | median 2026 % (Reserved) | median 2026 % (General) | n contested reserved | n contested general |
 |---|---|---|---|---|
-| DMK | -14.52 | -15.57 | 33 | 168 |
-| AIADMK | -16.2 | -13.29 | 43 | 169 |
+| DMK | 32.2 | 31.74 | 27 | 149 |
+| AIADMK | 29.95 | 28.73 | 35 | 137 |
 | TVK | 33.24 | 33.99 | 44 | 189 |
-| BJP | 28.49 | 12.46 | 7 | 38 |
-| INC | -11.82 | -13.19 | 8 | 27 |
-| PMK | -21.03 | -13.96 | 3 | 28 |
-| NTK | -2.59 | -2.25 | 44 | 190 |
+| BJP | 29.46 | 21.52 | 5 | 28 |
+| INC | 25.8 | 29.01 | 6 | 22 |
+| PMK | 27.74 | 28.58 | 1 | 17 |
+| NTK | 3.2 | 3.54 | 44 | 190 |
+
+## 2026 winners — by reservation status
+
+All 234 ACs: TVK 108, DMK 59, AIADMK 47
+
+Reserved seats (44): TVK 23, DMK 9, AIADMK 9, VCK 2, COMMUNIST PARTY OF I 1
+
+General seats (190): TVK 85, DMK 50, AIADMK 38, INC 5, PMK 4, COMMUNIST PARTY OF I 3
 
 ## Muslim-share quintile vs median swing
 
@@ -95,13 +114,13 @@ _Generated 2026-05-19T20:34:00.635113Z_
 
 | ac_no | name | district | DMK swing | TVK swing | AIADMK swing | Muslim% |
 |---|---|---|---|---|---|---|
-| 183 | Aranthangi | Pudukkottai | None | 40.08 | -30.31 | 7.06 |
-| 98 | Erode (East) | Erode | None | 42.93 | -14.91 | 3.38 |
-| 210 | Tiruvadanai | Ramanathapuram | None | 31.57 | -3.46 | 15.37 |
-| 216 | Srivaikuntam | Thoothukudi | None | 33.34 | -3.51 | 4.61 |
-| 39 | Sholinghur | Ranipet | None | 36.16 | None | None |
+| 161 | Mayiladuthurai | Nagapattinam | None | 27.88 | None | 7.96 |
 | 51 | Uthangarai | Krishnagiri | None | 34.16 | -21.33 | 6.13 |
-| 188 | Melur | Madurai | None | 30.07 | -15.85 | 5.56 |
-| 26 | Velachery | Chennai | None | 43.52 | -10.8 | 9.45 |
+| 39 | Sholinghur | Ranipet | None | 36.16 | None | None |
 | 56 | Thalli | Krishnagiri | None | 21.98 | None | 6.13 |
-| 205 | Sivakasi | Virudhunagar | None | 35.51 | -6.91 | 2.46 |
+| 233 | Vilavancode | Kanniyakumari | None | 28.46 | None | 4.2 |
+| 80 | Kallakurichi | Kallakurichi | None | 32.5 | -16.81 | None |
+| 159 | Kattumannarkoil | Cuddalore | None | 22.97 | -43.0 | 4.75 |
+| 178 | Gandarvakkottai | Pudukkottai | None | 35.08 | -36.16 | 7.06 |
+| 188 | Melur | Madurai | None | 30.07 | -15.85 | 5.56 |
+| 184 | Karaikudi | Sivaganga | None | 44.21 | None | 5.55 |

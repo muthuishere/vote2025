@@ -2,44 +2,119 @@
   "summary": {
     "n_acs_2021_join_2026": 234,
     "n_acs_with_religion": 203,
-    "generated_at": "2026-05-19T20:34:00.635113Z"
+    "generated_at": "2026-05-20T02:23:51.488005Z"
   },
-  "median_swing_pct_overall": {
+  "_caveat": "Earlier versions of this file conflated 'level' (single-year vote share) with 'swing' (year-on-year delta) when a party didn't contest both years. This version separates them. Use median_2026_level for parties new in 2026; use true_swing_summary only for parties that contested both years.",
+  "median_2026_level": {
     "DMK": {
-      "median": -15.32,
-      "mean": -15.21,
-      "n_acs": 201
+      "median_vote_share_2026": 31.8,
+      "mean_vote_share_2026": 32.49,
+      "n_acs_contested_2026": 176
     },
     "AIADMK": {
-      "median": -13.58,
-      "mean": -13.12,
-      "n_acs": 212
+      "median_vote_share_2026": 28.84,
+      "mean_vote_share_2026": 28.5,
+      "n_acs_contested_2026": 172
     },
     "TVK": {
-      "median": 33.73,
-      "mean": 34.88,
-      "n_acs": 233
+      "median_vote_share_2026": 33.73,
+      "mean_vote_share_2026": 34.88,
+      "n_acs_contested_2026": 233
     },
     "BJP": {
-      "median": 13.48,
-      "mean": 1.25,
-      "n_acs": 45
+      "median_vote_share_2026": 21.98,
+      "mean_vote_share_2026": 22.59,
+      "n_acs_contested_2026": 33
     },
     "INC": {
-      "median": -13.19,
-      "mean": -6.78,
-      "n_acs": 35
+      "median_vote_share_2026": 28.19,
+      "mean_vote_share_2026": 28.6,
+      "n_acs_contested_2026": 28
     },
     "PMK": {
-      "median": -14.78,
-      "mean": -12.22,
-      "n_acs": 31
+      "median_vote_share_2026": 28.16,
+      "mean_vote_share_2026": 27.05,
+      "n_acs_contested_2026": 18
     },
     "NTK": {
-      "median": -2.4,
-      "mean": -2.57,
-      "n_acs": 234
+      "median_vote_share_2026": 3.49,
+      "mean_vote_share_2026": 4.0,
+      "n_acs_contested_2026": 234
     }
+  },
+  "true_swing_summary": {
+    "DMK": {
+      "median_true_swing": -14.97,
+      "mean_true_swing": -14.77,
+      "n_acs_both_years": 163
+    },
+    "AIADMK": {
+      "median_true_swing": -12.63,
+      "mean_true_swing": -12.68,
+      "n_acs_both_years": 151
+    },
+    "BJP": {
+      "median_true_swing": -8.82,
+      "mean_true_swing": -8.56,
+      "n_acs_both_years": 8
+    },
+    "INC": {
+      "median_true_swing": -14.02,
+      "mean_true_swing": -13.81,
+      "n_acs_both_years": 18
+    },
+    "PMK": {
+      "median_true_swing": -10.21,
+      "mean_true_swing": -11.27,
+      "n_acs_both_years": 10
+    },
+    "NTK": {
+      "median_true_swing": -2.4,
+      "mean_true_swing": -2.57,
+      "n_acs_both_years": 234
+    }
+  },
+  "entry_type_counts": {
+    "DMK": {
+      "withdrew_2026": 25,
+      "new_in_2026": 13,
+      "both": 163
+    },
+    "AIADMK": {
+      "withdrew_2026": 40,
+      "new_in_2026": 21,
+      "both": 151
+    },
+    "TVK": {
+      "new_in_2026": 233
+    },
+    "BJP": {
+      "withdrew_2026": 12,
+      "both": 8,
+      "new_in_2026": 25
+    },
+    "INC": {
+      "withdrew_2026": 7,
+      "both": 18,
+      "new_in_2026": 10
+    },
+    "PMK": {
+      "new_in_2026": 8,
+      "withdrew_2026": 13,
+      "both": 10
+    },
+    "NTK": {
+      "both": 234
+    }
+  },
+  "legacy_delta_median_DO_NOT_CITE": {
+    "DMK": -15.32,
+    "AIADMK": -13.58,
+    "TVK": 33.73,
+    "BJP": 13.48,
+    "INC": -13.19,
+    "PMK": -14.78,
+    "NTK": -2.4
   },
   "religion_vs_swing_correlation_acwise": {
     "Hindu_pct": {
@@ -70,48 +145,166 @@
       "NTK": -0.03
     }
   },
-  "reservation_vs_swing": {
+  "reservation_2026_levels": {
     "DMK": {
-      "median_swing_reserved": -14.52,
-      "median_swing_general": -15.57,
-      "n_reserved": 33,
-      "n_general": 168
+      "median_2026_share_reserved": 32.2,
+      "median_2026_share_general": 31.74,
+      "n_contested_reserved": 27,
+      "n_contested_general": 149
     },
     "AIADMK": {
-      "median_swing_reserved": -16.2,
-      "median_swing_general": -13.29,
-      "n_reserved": 43,
-      "n_general": 169
+      "median_2026_share_reserved": 29.95,
+      "median_2026_share_general": 28.73,
+      "n_contested_reserved": 35,
+      "n_contested_general": 137
     },
     "TVK": {
-      "median_swing_reserved": 33.24,
-      "median_swing_general": 33.99,
-      "n_reserved": 44,
-      "n_general": 189
+      "median_2026_share_reserved": 33.24,
+      "median_2026_share_general": 33.99,
+      "n_contested_reserved": 44,
+      "n_contested_general": 189
     },
     "BJP": {
-      "median_swing_reserved": 28.49,
-      "median_swing_general": 12.46,
-      "n_reserved": 7,
-      "n_general": 38
+      "median_2026_share_reserved": 29.46,
+      "median_2026_share_general": 21.52,
+      "n_contested_reserved": 5,
+      "n_contested_general": 28
     },
     "INC": {
-      "median_swing_reserved": -11.82,
-      "median_swing_general": -13.19,
-      "n_reserved": 8,
-      "n_general": 27
+      "median_2026_share_reserved": 25.8,
+      "median_2026_share_general": 29.01,
+      "n_contested_reserved": 6,
+      "n_contested_general": 22
     },
     "PMK": {
-      "median_swing_reserved": -21.03,
-      "median_swing_general": -13.96,
-      "n_reserved": 3,
-      "n_general": 28
+      "median_2026_share_reserved": 27.74,
+      "median_2026_share_general": 28.58,
+      "n_contested_reserved": 1,
+      "n_contested_general": 17
     },
     "NTK": {
-      "median_swing_reserved": -2.59,
-      "median_swing_general": -2.25,
-      "n_reserved": 44,
-      "n_general": 190
+      "median_2026_share_reserved": 3.2,
+      "median_2026_share_general": 3.54,
+      "n_contested_reserved": 44,
+      "n_contested_general": 190
+    }
+  },
+  "winners_2026": {
+    "all_seats": [
+      {
+        "party_norm": "TVK",
+        "seats_won": 108
+      },
+      {
+        "party_norm": "DMK",
+        "seats_won": 59
+      },
+      {
+        "party_norm": "AIADMK",
+        "seats_won": 47
+      },
+      {
+        "party_norm": "INC",
+        "seats_won": 5
+      },
+      {
+        "party_norm": "COMMUNIST PARTY OF I",
+        "seats_won": 4
+      },
+      {
+        "party_norm": "PMK",
+        "seats_won": 4
+      },
+      {
+        "party_norm": "VCK",
+        "seats_won": 2
+      },
+      {
+        "party_norm": "IUML",
+        "seats_won": 2
+      },
+      {
+        "party_norm": "AMMK",
+        "seats_won": 1
+      },
+      {
+        "party_norm": "BJP",
+        "seats_won": 1
+      },
+      {
+        "party_norm": "DMDK",
+        "seats_won": 1
+      }
+    ],
+    "reserved_seats": {
+      "total": 44,
+      "by_party": [
+        {
+          "party_norm": "TVK",
+          "seats_won": 23
+        },
+        {
+          "party_norm": "DMK",
+          "seats_won": 9
+        },
+        {
+          "party_norm": "AIADMK",
+          "seats_won": 9
+        },
+        {
+          "party_norm": "VCK",
+          "seats_won": 2
+        },
+        {
+          "party_norm": "COMMUNIST PARTY OF I",
+          "seats_won": 1
+        }
+      ]
+    },
+    "general_seats": {
+      "total": 190,
+      "by_party": [
+        {
+          "party_norm": "TVK",
+          "seats_won": 85
+        },
+        {
+          "party_norm": "DMK",
+          "seats_won": 50
+        },
+        {
+          "party_norm": "AIADMK",
+          "seats_won": 38
+        },
+        {
+          "party_norm": "INC",
+          "seats_won": 5
+        },
+        {
+          "party_norm": "PMK",
+          "seats_won": 4
+        },
+        {
+          "party_norm": "COMMUNIST PARTY OF I",
+          "seats_won": 3
+        },
+        {
+          "party_norm": "IUML",
+          "seats_won": 2
+        },
+        {
+          "party_norm": "AMMK",
+          "seats_won": 1
+        },
+        {
+          "party_norm": "DMDK",
+          "seats_won": 1
+        },
+        {
+          "party_norm": "BJP",
+          "seats_won": 1
+        }
+      ]
     }
   },
   "muslim_quintile_vs_swing": [
@@ -275,49 +468,13 @@
   ],
   "top_10_dmk_loss_acs": [
     {
-      "ac_no": 183,
-      "ac_name": "Aranthangi",
-      "district_name": "Pudukkottai",
+      "ac_no": 161,
+      "ac_name": "Mayiladuthurai",
+      "district_name": "Nagapattinam",
       "DMK": null,
-      "TVK": 40.08,
-      "AIADMK": -30.31,
-      "Muslim_pct": 7.06
-    },
-    {
-      "ac_no": 98,
-      "ac_name": "Erode (East)",
-      "district_name": "Erode",
-      "DMK": null,
-      "TVK": 42.93,
-      "AIADMK": -14.91,
-      "Muslim_pct": 3.38
-    },
-    {
-      "ac_no": 210,
-      "ac_name": "Tiruvadanai",
-      "district_name": "Ramanathapuram",
-      "DMK": null,
-      "TVK": 31.57,
-      "AIADMK": -3.46,
-      "Muslim_pct": 15.37
-    },
-    {
-      "ac_no": 216,
-      "ac_name": "Srivaikuntam",
-      "district_name": "Thoothukudi",
-      "DMK": null,
-      "TVK": 33.34,
-      "AIADMK": -3.51,
-      "Muslim_pct": 4.61
-    },
-    {
-      "ac_no": 39,
-      "ac_name": "Sholinghur",
-      "district_name": "Ranipet",
-      "DMK": null,
-      "TVK": 36.16,
+      "TVK": 27.88,
       "AIADMK": null,
-      "Muslim_pct": null
+      "Muslim_pct": 7.96
     },
     {
       "ac_no": 51,
@@ -329,22 +486,13 @@
       "Muslim_pct": 6.13
     },
     {
-      "ac_no": 188,
-      "ac_name": "Melur",
-      "district_name": "Madurai",
+      "ac_no": 39,
+      "ac_name": "Sholinghur",
+      "district_name": "Ranipet",
       "DMK": null,
-      "TVK": 30.07,
-      "AIADMK": -15.85,
-      "Muslim_pct": 5.56
-    },
-    {
-      "ac_no": 26,
-      "ac_name": "Velachery",
-      "district_name": "Chennai",
-      "DMK": null,
-      "TVK": 43.52,
-      "AIADMK": -10.8,
-      "Muslim_pct": 9.45
+      "TVK": 36.16,
+      "AIADMK": null,
+      "Muslim_pct": null
     },
     {
       "ac_no": 56,
@@ -356,13 +504,58 @@
       "Muslim_pct": 6.13
     },
     {
-      "ac_no": 205,
-      "ac_name": "Sivakasi",
-      "district_name": "Virudhunagar",
+      "ac_no": 233,
+      "ac_name": "Vilavancode",
+      "district_name": "Kanniyakumari",
       "DMK": null,
-      "TVK": 35.51,
-      "AIADMK": -6.91,
-      "Muslim_pct": 2.46
+      "TVK": 28.46,
+      "AIADMK": null,
+      "Muslim_pct": 4.2
+    },
+    {
+      "ac_no": 80,
+      "ac_name": "Kallakurichi",
+      "district_name": "Kallakurichi",
+      "DMK": null,
+      "TVK": 32.5,
+      "AIADMK": -16.81,
+      "Muslim_pct": null
+    },
+    {
+      "ac_no": 159,
+      "ac_name": "Kattumannarkoil",
+      "district_name": "Cuddalore",
+      "DMK": null,
+      "TVK": 22.97,
+      "AIADMK": -43.0,
+      "Muslim_pct": 4.75
+    },
+    {
+      "ac_no": 178,
+      "ac_name": "Gandarvakkottai",
+      "district_name": "Pudukkottai",
+      "DMK": null,
+      "TVK": 35.08,
+      "AIADMK": -36.16,
+      "Muslim_pct": 7.06
+    },
+    {
+      "ac_no": 188,
+      "ac_name": "Melur",
+      "district_name": "Madurai",
+      "DMK": null,
+      "TVK": 30.07,
+      "AIADMK": -15.85,
+      "Muslim_pct": 5.56
+    },
+    {
+      "ac_no": 184,
+      "ac_name": "Karaikudi",
+      "district_name": "Sivaganga",
+      "DMK": null,
+      "TVK": 44.21,
+      "AIADMK": null,
+      "Muslim_pct": 5.55
     }
   ]
 }

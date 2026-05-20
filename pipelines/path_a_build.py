@@ -209,12 +209,27 @@ def _norm_party(p: str) -> str:
     return PARTY_NORM.get(p.upper().strip(), p.upper().strip()[:20])
 
 
+# Yercaud (AC 83) and Senthamangalam (AC 93) are SC-reserved per ECI 2008
+# Delimitation Order — kracekumar's 2021 CSV mis-labels them as ST.
+# TN has 44 SC + 2 ST = 46 reserved. The 2 ST are Aravakkurichi & Karaikudi
+# (per the 2008 Delimitation Order — Wikipedia lists differ; we override by AC).
+RESERVATION_OVERRIDES: dict[int, str] = {
+    83: "SC",   # Yercaud — kracekumar had "ST"
+    93: "SC",   # Senthamangalam — kracekumar had "ST"
+}
+
+
 def compute_swing(df_2021: pl.DataFrame, df_2026: pl.DataFrame) -> pl.DataFrame:
-    """Compute per-AC vote shares 2021 + 2026 + swing for each major party."""
+    """Compute per-AC vote shares 2021 + 2026 + delta + an entry_type label
+    so consumers don't conflate brand-new contests with genuine swings."""
     # AC metadata from 2021 (authoritative — has district, constituency_type)
     ac_meta = df_2021.select(["ac_no", "ac_name", "district_name", "constituency_type"]).unique().with_columns(
         pl.col("ac_no").cast(pl.Int64)
     )
+    # Apply reservation overrides
+    ac_meta = ac_meta.with_columns(
+        pl.col("ac_no").replace_strict(RESERVATION_OVERRIDES, default=pl.col("constituency_type")).alias("constituency_type_fixed")
+    ).drop("constituency_type").rename({"constituency_type_fixed": "constituency_type"})
 
     # 2021: aggregate vote shares per AC×party
     s21 = df_2021.with_columns(
@@ -238,9 +253,25 @@ def compute_swing(df_2021: pl.DataFrame, df_2026: pl.DataFrame) -> pl.DataFrame:
     )
 
     # Full join on (ac_no, party_norm) — neither has metadata so we add it later
-    swing = s21_pct.join(s26_pct, on=["ac_no", "party_norm"], how="full", coalesce=True).with_columns(
-        (pl.col("pct_2026").fill_null(0.0) - pl.col("pct_2021").fill_null(0.0)).round(2).alias("swing_pct")
-    )
+    swing = s21_pct.join(s26_pct, on=["ac_no", "party_norm"], how="full", coalesce=True)
+
+    # entry_type: how to interpret this row
+    swing = swing.with_columns([
+        pl.when(pl.col("pct_2021").is_not_null() & pl.col("pct_2026").is_not_null()).then(pl.lit("both"))
+          .when(pl.col("pct_2021").is_not_null() & pl.col("pct_2026").is_null()).then(pl.lit("withdrew_2026"))
+          .when(pl.col("pct_2021").is_null() & pl.col("pct_2026").is_not_null()).then(pl.lit("new_in_2026"))
+          .otherwise(pl.lit("never"))
+          .alias("entry_type"),
+        # `delta_pct` = pct_2026 − pct_2021 with nulls→0 (legacy field, kept for back-compat)
+        (pl.col("pct_2026").fill_null(0.0) - pl.col("pct_2021").fill_null(0.0)).round(2).alias("delta_pct"),
+        # `true_swing_pct` = pct_2026 − pct_2021 ONLY when both years contested; else null
+        pl.when(pl.col("pct_2021").is_not_null() & pl.col("pct_2026").is_not_null())
+          .then((pl.col("pct_2026") - pl.col("pct_2021")).round(2))
+          .otherwise(None)
+          .alias("true_swing_pct"),
+    ])
+    # Legacy alias for back-compat with earlier site copy
+    swing = swing.with_columns(pl.col("delta_pct").alias("swing_pct"))
     # Attach metadata from 2021 (left join — TVK still gets ac_name)
     swing = swing.join(ac_meta, on="ac_no", how="left")
     return swing
@@ -287,7 +318,7 @@ def ac_demographics(census: pl.DataFrame, results_2021: pl.DataFrame) -> pl.Data
 
 # ---------- Step 6: derive insights ----------
 
-def derive_insights(swing: pl.DataFrame, demo: pl.DataFrame) -> dict:
+def derive_insights(swing: pl.DataFrame, demo: pl.DataFrame, df_2026: pl.DataFrame | None = None) -> dict:
     # Restrict to major parties + a single row per (ac, party) — pivot
     major = ["DMK", "AIADMK", "TVK", "BJP", "INC", "PMK", "NTK"]
     swing_major = swing.filter(pl.col("party_norm").is_in(major))
@@ -308,20 +339,48 @@ def derive_insights(swing: pl.DataFrame, demo: pl.DataFrame) -> dict:
             "n_acs_2021_join_2026": pvt.shape[0],
             "n_acs_with_religion": full.filter(pl.col("Hindu_pct").is_not_null()).shape[0],
             "generated_at": dt.datetime.utcnow().isoformat() + "Z",
-        }
+        },
+        "_caveat": "Earlier versions of this file conflated 'level' (single-year vote share) with 'swing' (year-on-year delta) when a party didn't contest both years. This version separates them. Use median_2026_level for parties new in 2026; use true_swing_summary only for parties that contested both years.",
     }
 
-    # Median swing per party — overall TN
-    insights["median_swing_pct_overall"] = {}
+    # Median 2026 level per party (the honest TVK / BJP / new-entrants headline)
+    insights["median_2026_level"] = {}
+    for p in major:
+        rows = swing.filter((pl.col("party_norm") == p) & pl.col("pct_2026").is_not_null())
+        if len(rows):
+            med = rows["pct_2026"].median()
+            mean = rows["pct_2026"].mean()
+            insights["median_2026_level"][p] = {
+                "median_vote_share_2026": round(med, 2),
+                "mean_vote_share_2026": round(mean, 2),
+                "n_acs_contested_2026": len(rows),
+            }
+
+    # True swing — only ACs where party contested both years
+    insights["true_swing_summary"] = {}
+    for p in major:
+        rows = swing.filter((pl.col("party_norm") == p) & (pl.col("entry_type") == "both"))
+        if len(rows):
+            med = rows["true_swing_pct"].drop_nulls().median()
+            mean = rows["true_swing_pct"].drop_nulls().mean()
+            insights["true_swing_summary"][p] = {
+                "median_true_swing": round(med, 2) if med is not None else None,
+                "mean_true_swing": round(mean, 2) if mean is not None else None,
+                "n_acs_both_years": int(rows["true_swing_pct"].drop_nulls().len()),
+            }
+
+    # Entry-type breakdown so anyone reading the parquet sees what's what
+    insights["entry_type_counts"] = {}
+    for p in major:
+        breakdown = swing.filter(pl.col("party_norm") == p).group_by("entry_type").agg(pl.len().alias("n"))
+        insights["entry_type_counts"][p] = {row["entry_type"]: int(row["n"]) for row in breakdown.to_dicts()}
+
+    # Legacy field — kept for diff-checking against earlier site copy. Do NOT cite.
+    insights["legacy_delta_median_DO_NOT_CITE"] = {}
     for p in major:
         if p in pvt.columns:
             med = pvt[p].drop_nulls().median()
-            mean = pvt[p].drop_nulls().mean()
-            insights["median_swing_pct_overall"][p] = {
-                "median": round(med, 2) if med is not None else None,
-                "mean": round(mean, 2) if mean is not None else None,
-                "n_acs": int(pvt[p].drop_nulls().len()),
-            }
+            insights["legacy_delta_median_DO_NOT_CITE"][p] = round(med, 2) if med is not None else None
 
     def pearson(xs: list, ys: list) -> float | None:
         n = len(xs)
@@ -350,20 +409,53 @@ def derive_insights(swing: pl.DataFrame, demo: pl.DataFrame) -> dict:
                     correlations[religion][p] = round(r_val, 3) if r_val is not None else None
     insights["religion_vs_swing_correlation_acwise"] = correlations
 
-    # Reservation effect on swing
-    reserved = full.filter(pl.col("constituency_type").is_in(["SC", "ST"]))
-    general = full.filter(pl.col("constituency_type") == "General")
-    insights["reservation_vs_swing"] = {}
+    # Reservation effect — use 2026 LEVEL (vote share), not the bogus "swing" the
+    # old version computed. Compare median 2026 vote share for each party in
+    # reserved vs general ACs, plus how many seats each party WON.
+    insights["reservation_2026_levels"] = {}
     for p in major:
-        if p in full.columns:
-            r_med = reserved[p].drop_nulls().median() if len(reserved) else None
-            g_med = general[p].drop_nulls().median() if len(general) else None
-            insights["reservation_vs_swing"][p] = {
-                "median_swing_reserved": round(r_med, 2) if r_med is not None else None,
-                "median_swing_general": round(g_med, 2) if g_med is not None else None,
-                "n_reserved": int(reserved[p].drop_nulls().len()),
-                "n_general": int(general[p].drop_nulls().len()),
-            }
+        rows = swing.filter((pl.col("party_norm") == p) & pl.col("pct_2026").is_not_null())
+        reserved_p = rows.filter(pl.col("constituency_type").is_in(["SC", "ST"]))
+        general_p = rows.filter(pl.col("constituency_type") == "General")
+        insights["reservation_2026_levels"][p] = {
+            "median_2026_share_reserved": round(reserved_p["pct_2026"].median(), 2) if len(reserved_p) else None,
+            "median_2026_share_general": round(general_p["pct_2026"].median(), 2) if len(general_p) else None,
+            "n_contested_reserved": len(reserved_p),
+            "n_contested_general": len(general_p),
+        }
+
+    # Who actually WON in reserved seats — from 2026 candidate_totals.
+    # Need df_2026; if not provided, skip this block.
+    if df_2026 is not None:
+        # Identify winner per AC: rank=1 by total_votes
+        winners = df_2026.filter(pl.col("ac_no").is_not_null()).with_columns(
+            pl.col("party").map_elements(_norm_party, return_dtype=pl.String).alias("party_norm")
+        ).sort(["ac_no", "total_votes"], descending=[False, True]).group_by("ac_no").first()
+        # Attach reservation
+        ac_meta = swing.select(["ac_no", "constituency_type"]).unique()
+        winners = winners.join(ac_meta, on="ac_no", how="left")
+
+        reserved_winners = winners.filter(pl.col("constituency_type").is_in(["SC", "ST"]))
+        gen_winners = winners.filter(pl.col("constituency_type") == "General")
+
+        reserved_breakdown = (
+            reserved_winners.group_by("party_norm").agg(pl.len().alias("seats_won"))
+            .sort("seats_won", descending=True).to_dicts()
+        )
+        gen_breakdown = (
+            gen_winners.group_by("party_norm").agg(pl.len().alias("seats_won"))
+            .sort("seats_won", descending=True).to_dicts()
+        )
+        all_breakdown = (
+            winners.group_by("party_norm").agg(pl.len().alias("seats_won"))
+            .sort("seats_won", descending=True).to_dicts()
+        )
+
+        insights["winners_2026"] = {
+            "all_seats": all_breakdown,
+            "reserved_seats": {"total": len(reserved_winners), "by_party": reserved_breakdown},
+            "general_seats": {"total": len(gen_winners), "by_party": gen_breakdown},
+        }
 
     # Muslim-share quintile vs TVK / DMK / AIADMK swing
     if "Muslim_pct" in full.columns:
@@ -416,7 +508,7 @@ def main() -> int:
     put_parquet(s3, bucket, "demographics/curated/ac_demographics.parquet", demo)
 
     print("[6/6] deriving insights ...")
-    insights = derive_insights(swing, demo)
+    insights = derive_insights(swing, demo, df_2026=df_2026)
 
     json_path = INSIGHTS / "path_a_summary.json"
     json_path.write_text(json.dumps(insights, indent=2, default=str))
@@ -429,12 +521,19 @@ def main() -> int:
     md.append(f"**Scope:** {insights['summary']['n_acs_2021_join_2026']} ACs with 2021↔2026 join, "
               f"{insights['summary']['n_acs_with_religion']} with religion mix attached.")
     md.append("")
-    md.append("## Median swing 2021 → 2026 (% points)")
+    md.append("## Median 2026 vote share per party (level, not swing)")
     md.append("")
-    md.append("| Party | Median swing | Mean swing | # ACs |")
+    md.append("| Party | Median 2026 % | Mean 2026 % | # ACs contested |")
     md.append("|---|---|---|---|")
-    for p, v in insights["median_swing_pct_overall"].items():
-        md.append(f"| {p} | {v['median']} | {v['mean']} | {v['n_acs']} |")
+    for p, v in insights.get("median_2026_level", {}).items():
+        md.append(f"| {p} | {v['median_vote_share_2026']} | {v['mean_vote_share_2026']} | {v['n_acs_contested_2026']} |")
+    md.append("")
+    md.append("## True swing — only ACs where party contested both 2021 AND 2026")
+    md.append("")
+    md.append("| Party | Median swing | Mean swing | # ACs both years |")
+    md.append("|---|---|---|---|")
+    for p, v in insights.get("true_swing_summary", {}).items():
+        md.append(f"| {p} | {v['median_true_swing']} | {v['mean_true_swing']} | {v['n_acs_both_years']} |")
     md.append("")
     md.append("## Religion % vs party swing — booth-AC Pearson r")
     md.append("")
@@ -446,12 +545,22 @@ def main() -> int:
         for p, r_val in party_corrs.items():
             md.append(f"| {p} | {r_val} |")
         md.append("")
-    md.append("## Reservation status vs swing")
+    md.append("## Reservation — 2026 vote share level (NOT swing)")
     md.append("")
-    md.append("| Party | median swing (Reserved SC/ST) | median swing (General) | n_reserved | n_general |")
+    md.append("| Party | median 2026 % (Reserved) | median 2026 % (General) | n contested reserved | n contested general |")
     md.append("|---|---|---|---|---|")
-    for p, v in insights["reservation_vs_swing"].items():
-        md.append(f"| {p} | {v['median_swing_reserved']} | {v['median_swing_general']} | {v['n_reserved']} | {v['n_general']} |")
+    for p, v in insights.get("reservation_2026_levels", {}).items():
+        md.append(f"| {p} | {v['median_2026_share_reserved']} | {v['median_2026_share_general']} | {v['n_contested_reserved']} | {v['n_contested_general']} |")
+    md.append("")
+    md.append("## 2026 winners — by reservation status")
+    md.append("")
+    if insights.get("winners_2026"):
+        w = insights["winners_2026"]
+        md.append(f"All 234 ACs: TVK {next((r['seats_won'] for r in w['all_seats'] if r['party_norm']=='TVK'), 0)}, DMK {next((r['seats_won'] for r in w['all_seats'] if r['party_norm']=='DMK'), 0)}, AIADMK {next((r['seats_won'] for r in w['all_seats'] if r['party_norm']=='AIADMK'), 0)}")
+        md.append("")
+        md.append(f"Reserved seats ({w['reserved_seats']['total']}): " + ", ".join(f"{r['party_norm']} {r['seats_won']}" for r in w['reserved_seats']['by_party']))
+        md.append("")
+        md.append(f"General seats ({w['general_seats']['total']}): " + ", ".join(f"{r['party_norm']} {r['seats_won']}" for r in w['general_seats']['by_party'][:6]))
     md.append("")
     if insights.get("muslim_quintile_vs_swing"):
         md.append("## Muslim-share quintile vs median swing")

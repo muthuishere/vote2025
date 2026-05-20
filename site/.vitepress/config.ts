@@ -29,13 +29,26 @@ export default defineConfig({
         ],
       },
       {
-        text: 'Findings',
+        text: 'Data findings',
         items: [
-          { text: '1. The TVK wave', link: '/findings/tvk-wave' },
-          { text: '2. Religion vs swing', link: '/findings/religion' },
-          { text: '3. Reservation effect', link: '/findings/reservation' },
-          { text: '4. Chennai metro', link: '/findings/geography' },
-          { text: '5. Honest limits', link: '/findings/limits' },
+          { text: 'Cliffhangers (1-vote AC)', link: '/findings/cliffhangers' },
+          { text: 'Postal vs EVM (−10.6 pp on TVK)', link: '/findings/postal-vs-evm' },
+          { text: 'Round-wise drama (AC 56)', link: '/findings/round-drama' },
+          { text: 'Vote-to-seat efficiency', link: '/findings/vote-efficiency' },
+          { text: 'Third-front → TVK', link: '/findings/third-front-collapse' },
+          { text: 'Kolathur: Stalin\'s loss', link: '/findings/kolathur-drama' },
+          { text: 'DMK bled uniformly', link: '/findings/dmk-bastions' },
+        ],
+      },
+      {
+        text: 'Context findings',
+        items: [
+          { text: 'The TVK wave (levels)', link: '/findings/tvk-wave' },
+          { text: 'Religion vs swing', link: '/findings/religion' },
+          { text: 'Reservation seats', link: '/findings/reservation' },
+          { text: 'Geography', link: '/findings/geography' },
+          { text: 'Honest limits', link: '/findings/limits' },
+          { text: 'What we got wrong', link: '/findings/we-got-it-wrong' },
         ],
       },
       {
