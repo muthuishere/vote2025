@@ -35,3 +35,17 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # Claude Code session state
 .claude/
+
+# Infra / secrets vault (Hetzner Object Storage creds, etc.)
+infra/
+
+# VitePress build artifacts
+site/.vitepress/cache/
+site/.vitepress/dist/
+
+# Python venv (managed by uv)
+.venv/
+__pycache__/
+
+# Locally downloaded data (re-fetchable)
+/tmp/path_a_data/

@@ -1,0 +1,18 @@
+[project]
+name = "tnelection2026"
+version = "0.1.0"
+description = "Tamil Nadu Election analyser — Hetzner S3 + DuckDB pipeline"
+requires-python = ">=3.10"
+dependencies = [
+    "boto3>=1.34",
+    "duckdb>=1.0",
+    "polars>=1.0",
+    "httpx>=0.27",
+    "selectolax>=0.3",
+    "pdfplumber>=0.11",
+    "pyshp>=2.3",
+    "fastexcel>=0.12",
+]
+
+[tool.uv]
+package = false
